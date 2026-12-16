@@ -220,6 +220,8 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 저장 파일에서 헤더와 실제 오디오 바이트 수를 따로 확인합니다. 24kHz에서 원본보다 3프레임 짧아지면 64회 반복 시 192프레임, 즉 8ms 차이가 납니다. 이 합성 예시에서 시간 차이가 줄어도 한 채널의 경계 변화가 커질 수 있습니다. 음질 선호도는 측정하지 않았습니다.
 
+**다시 저장해도 같은 파일일까?** 방금 저장한 WAV를 열면 처음 500ms가 편집 구간으로 잡힙니다. **Use entire WAV · 0 ms tolerance**를 누르고 다시 저장합니다. [브라우저 재저장 검사](https://github.com/estona815/repeat-window/blob/eacef52630bd74af219fba6e64192de8664d96df/roundtrip.py)에서 위 세 설정의 첫 저장본과 두 번째 저장본은 각각 바이트 단위로 일치했습니다. 측정 대상은 앱이 만든 합성 WAV이며, 외부 파일의 메타데이터는 보존하지 않습니다.
+
 ## 11. Facade Ray · 표시용 반올림이 판정을 바꾸는 경우
 
 [실행](https://estona815.github.io/facade-ray/) · [검증한 코드](https://github.com/estona815/facade-ray/tree/3100344aee128445cc25f19debc676322502af89)
