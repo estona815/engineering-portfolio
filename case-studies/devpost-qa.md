@@ -1,8 +1,8 @@
 # 권준 · Devpost 프로젝트 검증 사례
 
-[포트폴리오 홈](../README.md) · [전체 프로젝트](../docs/PROJECT_INDEX.md) · 2026년 12월 16일 기준
+[포트폴리오 홈](../README.md) · [전체 프로젝트](../docs/PROJECT_INDEX.md) · 2026년 12월 17일 기준
 
-**같은 강의실을 두 번 확인하게 되는 오류부터, 실험 조건 하나로 설계 순위가 바뀌는 경우까지.** 아래 네 예시는 설치나 로그인 없이 브라우저에서 재현할 수 있습니다. 수상 내역은 별도로 표시했습니다.
+**같은 강의실을 두 번 확인하게 되는 오류부터, 실험 조건 하나로 설계 순위가 바뀌는 경우까지.** 아래 여섯 예시는 설치나 로그인 없이 브라우저에서 재현할 수 있습니다. 수상 내역은 별도로 표시했습니다.
 
 ## 후원사상 2건
 
@@ -12,6 +12,28 @@
 | [VisitWeave](https://devpost.com/software/visitweave) | 방문 전 작성한 질문에 근거가 된 메모를 연결해 사용자가 직접 확인하고 고칠 수 있게 합니다. | [UnivaBio](https://univabio.devpost.com/project-gallery) · **Tin Computer Growth Credits (TOP 100 PROJECTS)** |
 
 두 상 모두 서비스 크레딧을 제공하는 비현금 후원사상입니다. 지급 여부는 확인되지 않았습니다.
+
+<a id="demo-checks"></a>
+## 여섯 사례를 한 번에 확인하기
+
+| 앱 | 재현할 동작 | 기대 결과 |
+|---|---|---|
+| [Shiftleaf](https://estona815.github.io/shiftleaf/) | 기본 카드의 Done, next를 더블클릭 | 한 단계만 완료되고 출발 시각에 초점 유지 |
+| [QueueCast](https://estona815.github.io/queuecast/#pilot) | 뉴욕 210명 배치에서 인계 주기 비교 | 전면 변경 시 시간당 인계 조건에서는 분기 1,644건 감소, 자정 인계에서는 452건 증가 |
+| [InkBridge](https://estona815.github.io/inkbridge/compare.html#uncertain) | 두 번째 긁힘 비율을 0~100%에서 0~25%로 제한 | 최선과의 최대 격차가 가장 작은 배치가 41·53·55에서 52·53·55로 변경 |
+| [PairProbe](https://estona815.github.io/pairprobe-constructed-2026/cards.html#fixed) | 3번 답을 0.07에서 0.7로 수정 | 자릿값 풀이의 3번 불일치 안내가 사라짐 |
+| [DecayBench](https://estona815.github.io/decaybench/gap.html) | 15분에 유지율 73.53%, 73.55%, 73.58% 비교 | 가운데 값만 불가능 |
+| [PinMirror](https://estona815.github.io/pinmirror/) | 비교 기록에서 불일치 개수만 변경 | 저장된 행과 맞지 않는다는 경고 |
+
+[실행 스크립트](../scripts/demo_checks.py)는 [고정 버전 목록](../scripts/demo_assets.json)에 지정한 공개 파일 10개를 GitHub에서 받고 SHA-256을 대조합니다. 브라우저는 검증된 파일을 메모리에서 읽습니다. 버전이나 내용이 바뀌어 검증에 실패하면 실행을 중단합니다. 위 링크는 이후 갱신될 수 있습니다.
+
+```sh
+python3 -m pip install playwright==1.60.0
+python3 -m playwright install chromium webkit
+python3 -B scripts/demo_checks.py --webkit
+```
+
+Chromium만 설치했다면 마지막 명령에서 `--webkit`을 빼면 됩니다. 각 사례의 핵심 동작 한 가지씩을 확인합니다. 실제 사용자 효과와 수상 여부는 이 검사로 판단할 수 없습니다.
 
 ## 1. Shiftleaf · 공백 하나로 완료한 단계가 사라지는 문제
 
@@ -95,8 +117,30 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 [실험 ZIP](https://github.com/estona815/pairprobe-constructed-2026/archive/c92f044bfce00b600dd643f4ffa3034355da5271.zip)을 풀고 `python3 -B fresh.py`를 실행하면 994개 질문을 비교한 결과가 나옵니다.
 
-추가 질문이 어려울 때는 [8문항 인쇄 실험](https://estona815.github.io/pairprobe-constructed-2026/cards.html#fixed)을 엽니다. 2번이 비어 있고 3번이 잘못 기록된 예시입니다. 7번까지는 두 풀이가 맞지만 8번에서 0.4를 선택하면 자릿값 풀이만 남습니다. 각 규칙을 일관되게 적용하고 누락과 오기록이 각각 하나 이하일 때의 결과입니다. [검증한 버전](https://github.com/estona815/pairprobe-constructed-2026/blob/fa5f5d30430bd23236c4849201a86470e237205e/cards.html)
+추가 질문이 어려울 때는 [8문항 인쇄 실험](https://estona815.github.io/pairprobe-constructed-2026/cards.html#fixed)을 엽니다. 2번이 비어 있고 3번이 잘못 기록된 예시입니다. 7번까지는 두 풀이가 맞지만 8번에서 0.4를 선택하면 자릿값 풀이만 남습니다. 각 규칙을 일관되게 적용하고 누락과 오기록이 각각 하나 이하일 때의 결과입니다. [검증한 버전](https://github.com/estona815/pairprobe-constructed-2026/blob/416b8d913a8d7698b165f02ad667768ca531549a/cards.html)
+
+## 5. DecayBench · 범위 안의 값이 불가능한 경우
+
+[실험 열기](https://estona815.github.io/decaybench/gap.html) · [출품 설명](https://devpost.com/software/decaybench)
+
+온도계가 시작 시 80°C, 2분에 55°C, 15분에 31°C를 표시했다고 가정합니다. 실내와 시료의 온도 차이가 매분 얼마나 남는지 비교합니다.
+
+1. **73.53%**에서는 실내 온도 30°C, **73.58%**에서는 29°C가 관측값을 설명합니다.
+2. 중간값 **73.55%**에서는 가능한 조합이 없습니다. 30°C 방에서는 2분 값이 너무 높고 29°C 방에서는 15분 값이 너무 낮습니다.
+3. **73.58%**를 유지하고 **16 min**을 누르면 29°C 조건도 사라집니다.
+
+시작 온도와 실내 온도에 정수만 허용한 모의실험입니다. 양 끝값만 기록하면 중간의 빈 구간을 놓치므로 양 끝과 그 사이를 함께 검사했습니다.
+
+## 6. PinMirror · 저장한 비교 기록의 내부 모순 찾기
+
+[실험 열기](https://estona815.github.io/pinmirror/) · [출품 설명](https://devpost.com/software/pinmirror)
+
+1. **Clear sketch for my own entry**를 눌러 도면은 123456으로 두고 스케치에 213456을 입력합니다. **Front**를 선택합니다.
+2. **Check a saved comparison**에서 **Keep current report**를 누릅니다. 두 자리의 라벨이 뒤바뀌어 불일치가 2건입니다.
+3. 저장된 텍스트에서 `Differences: 2`만 `Differences: 0`으로 바꿉니다. 여섯 행에서 다시 계산한 결과와 달라 경고가 나타납니다.
+
+이 검사는 가상 도면의 라벨과 요약 수치가 일치하는지만 확인합니다. 작성자의 관찰 방향이나 파일의 진위는 판정할 수 없습니다.
 
 ---
 
-**제작과 검증** · 위 네 사례는 출품 후 검증한 버전을 기준으로 작성했습니다. Codex가 코드와 검증 스크립트, 설명을 생성했습니다. 실행 사이트는 이후 갱신될 수 있어 각 항목에 검증 당시의 커밋을 연결했습니다.
+**제작과 검증** · 위 여섯 사례는 출품 후 검증한 버전을 기준으로 작성했습니다. Codex가 코드와 검증 스크립트, 설명을 생성했습니다. 실행 사이트는 이후 갱신될 수 있어 각 항목에 검증 당시의 커밋을 연결했습니다.

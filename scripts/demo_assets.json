@@ -1,0 +1,54 @@
+[
+  {
+    "repo": "pairprobe-constructed-2026",
+    "commit": "416b8d913a8d7698b165f02ad667768ca531549a",
+    "entry": "cards.html#fixed",
+    "files": {
+      "cards.html": "db7631f5e6174f5fbc27b087ad42a4981de8cf5bac0e4ad6db430405db6a7f35"
+    }
+  },
+  {
+    "repo": "shiftleaf",
+    "commit": "6265e05b525886252f2c6f7f028fbb09ad2fb58c",
+    "entry": "index.html",
+    "files": {
+      "index.html": "1a71ce0396f86d83988dee50c6453c9dc0a3a8d7c272d010087768a2850f3a4a"
+    }
+  },
+  {
+    "repo": "queuecast",
+    "commit": "b4acd26f808244e69a2b58b0df53ee9b26923a60",
+    "entry": "index.html#pilot",
+    "files": {
+      "index.html": "c69407f633722be588aa0c70720e515af0781294b1a91d3915320e3b3cf6e23a"
+    }
+  },
+  {
+    "repo": "inkbridge",
+    "commit": "46bfd30d1bcbc2c837144c9bcc16f85b1b221160",
+    "entry": "compare.html#uncertain",
+    "files": {
+      "compare.html": "d4895ec94ca642030f836de5493f0fd4c41e1cea88ba9d9ac4c8480d154f7a9f",
+      "flow.js": "f8181561214034c1c88f817354b0b87247f73518c94fd0c3834d5ab1211e1b63"
+    }
+  },
+  {
+    "repo": "decaybench",
+    "commit": "bef78c19219a8d7ba636b9083918114b7337b1cd",
+    "entry": "gap.html",
+    "files": {
+      "gap.html": "bfccb14d4723de953cb5de8600202774b6faafbd4bfca20664de540dad327917"
+    }
+  },
+  {
+    "repo": "pinmirror",
+    "commit": "ecd89b6bb5fc62552063fadba567f68d79379e42",
+    "entry": "index.html",
+    "files": {
+      "index.html": "e78227db5695c60af984bc32a133f5bf82d315bc821b7dd0385623293c464656",
+      "style.css": "fb3e4a8c5d35a62aa047e1479ba61d63c77b8c959231221175624ef3128b3dbe",
+      "map.js": "2d83a8da005b82d82666e05d5381782ee626a4db02196dff5707531d03ace59f",
+      "lab.js": "f33f926d3d183f22ce6696110b4f1aed083ee0a9afdb0f1ad50eabf0d3bd7366"
+    }
+  }
+]

@@ -12,6 +12,10 @@ I study Mechatronics at Korea Polytechnics, Seoul Jeongsu Campus, with graduatio
 
 Entering `15.000000001` minutes in Shiftleaf produced `09:24.99999999900001` on the departure card. The [Playwright regression](scripts/shiftleaf_regression.py) fetches two pinned HTML files, checks their SHA-256 hashes and runs both offline. It checks field focus, recovery without losing progress and a departure on the previous day. [Setup and evidence](case-studies/devpost-qa.md#clock-replay). OpenAI Codex assisted with implementation, tests and documentation. All schedules are fictional.
 
+## Run six browser checks
+
+[Replay the six cases](scripts/demo_checks.py) with `python3 -B scripts/demo_checks.py --webkit` after installing Playwright and both browser engines. The script verifies pinned source files before loading them in isolated browser contexts. It checks one interaction per project, including a skipped checklist step, an inconsistent saved report and a gap between feasible cooling rates. [Setup and expected results in Korean](case-studies/devpost-qa.md#demo-checks). OpenAI Codex assisted with the code, checks and documentation.
+
 ## Devpost sponsor awards
 
 - [VisitWeave](https://devpost.com/software/visitweave) links each question for a medical appointment to the note behind it. [Open the app](https://estona815.github.io/visitweave-univabio-2026/) and trace a question back to its source. UnivaBio awarded **Tin Computer Growth Credits (TOP 100 PROJECTS)**.
