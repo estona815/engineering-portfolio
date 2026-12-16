@@ -19,7 +19,7 @@
     {
       "path": "README.md",
       "bytes": 9130,
-      "sha256": "3f2bb7beb7f17fd8db59ed7e2c5d7fee71a195cf9b5ec1c0eb324fa5e95458ca"
+      "sha256": "32ecfcb6f2c486065fea89b8031affc91f7c36f19e5f5cf132d05a75aa1a0f83"
     },
     {
       "path": "case-studies/CANONLOOP.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 5065,
-      "sha256": "f041204bd1cc5b96217e3758490725ae15754bda622d5a16503e20bf6b138201"
+      "bytes": 6942,
+      "sha256": "175bf23d9c6fb707967a966452fa6a64f2b97c9503be07fdeeaf0aefb6ca4819"
     },
     {
       "path": "case-studies/focus-battery.md",

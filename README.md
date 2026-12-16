@@ -11,7 +11,7 @@
 
 **[이력서](docs/RESUME_QA_KO.md)** · [프로젝트 안내](docs/PROJECT_INDEX.md) · [수상·선정 근거](docs/ACHIEVEMENTS.md) · [English](README.en.md)
 
-[**Devpost 검증 사례 3건과 비현금 후원사상 2건**](case-studies/devpost-qa.md) · [QueueCast 실행](https://estona815.github.io/queuecast/) · [재현용 소스 ZIP](https://github.com/estona815/queuecast/archive/798769dd625b16e9928f54567e9f994132785b64.zip)
+[**Devpost 검증 사례 4건과 비현금 후원사상 2건**](case-studies/devpost-qa.md) · [QueueCast 실행](https://estona815.github.io/queuecast/) · [재현용 소스 ZIP](https://github.com/estona815/queuecast/archive/798769dd625b16e9928f54567e9f994132785b64.zip)
 
 **QueueCast에서 하루를 빼도 결론이 같을까?** 뉴욕시 311 민원 건수에 가상의 210명 근무표를 적용해 하루 최대 한 명의 근무조를 변경했습니다. 자정에 미처리 업무를 이관하면 2025년 4분기 이관량이 13건 줄지만, 10월 22일만 집계에서 빼면 35건 늘어납니다. 매시간 이관하면 어느 하루를 빼도 795~877건 줄었습니다. 실제 기관의 운영 효과는 측정하지 않았습니다.
 
