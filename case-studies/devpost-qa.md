@@ -25,6 +25,34 @@
 
 같은 방인지 판정할 때와 진행 상태를 복원할 때 동일한 공백 및 유니코드 정규화 규칙을 사용합니다. Chromium과 WebKit에서 확인했으며 실제 학생의 시간 절감 효과는 측정하지 않았습니다.
 
+<a id="clock-replay"></a>
+### 출발 시각 오류를 두 버전에서 재현하기
+
+같은 강의실 확인을 마친 상태에서 이동 시간을 바꿔 봅니다. 두 브라우저의 숫자 입력란은 정수에 아주 가까운 소수를 허용했습니다. 이 값을 그대로 09시 40분에서 빼자 시각에 소수점이 남았습니다.
+
+| 확인할 동작 | 관찰한 결과 |
+| --- | --- |
+| [수정 전](https://github.com/estona815/shiftleaf/blob/2ded2939e043699f91dd581fc4e9b4cc04c3d77c/index.html)에 `15.000000001`분 입력 | `Leave by 09:24.99999999900001` 표시 |
+| [수정 후](https://github.com/estona815/shiftleaf/blob/5594eec23e61107f1a30e9a35b429f6ef30f66db/index.html)에 같은 값 입력 | 입력을 보존하고 오류 목록에서 해당 필드로 이동 |
+| `15.0`으로 정정 | 강의실 확인을 유지하고 `Leave by 09:25` 표시 |
+| 수업 00시 10분, 이동 25분 | 전날 23시 45분이라고 안내 |
+
+입력 문자열에서 소수점과 지수의 위치를 함께 검사합니다. 계산하기 전에 소수부가 사라지는 경우도 있어 숫자로 변환한 결과만으로는 부족합니다.
+
+#### Run the regression
+
+Python 3와 가상 환경을 준비한 뒤 포트폴리오 루트에서 실행합니다. 처음 설치할 때 브라우저 다운로드가 필요합니다.
+
+```sh
+python3 -m pip install playwright==1.60.0
+python3 -m playwright install chromium
+python3 -B scripts/shiftleaf_regression.py
+```
+
+For WebKit, also run `python3 -m playwright install webkit` and append `--webkit` to the test command. The test downloads only the two pinned source pages, verifies their hashes and disables browser networking. It exits with an error if the original defect cannot be reproduced or the corrected flow fails.
+
+[테스트 코드](../scripts/shiftleaf_regression.py) · [수정 내역](https://github.com/estona815/shiftleaf/compare/2ded2939e043699f91dd581fc4e9b4cc04c3d77c...5594eec23e61107f1a30e9a35b429f6ef30f66db)
+
 ## 2. QueueCast · 근무시간이 다른 배치안을 공정하게 비교하기
 
 [실행하기](https://estona815.github.io/queuecast/) · [검증한 코드](https://github.com/estona815/queuecast/tree/6207961bc0f36813812d60edb57083fc850e374c) · [출품 설명](https://devpost.com/software/queuecast)
@@ -37,6 +65,8 @@
 | 같은 인원만 연장 | 28명 | 28명 | 1,644건 |
 
 두 결과의 차이인 24건은 모형에서 추가로 일한 두 사람이 한 시간에 12건씩 처리한 양과 같습니다. [뉴욕시 공개 데이터](https://data.cityofnewyork.us/d/erm2-nwe9)는 요청 집계를 제공합니다. 시간별 분할과 인력 배치는 가정이며 실제 대기시간이나 비용 절감은 측정하지 않았습니다.
+
+**평가에서 하루를 빼는 것과 그날의 기록 없이 근무표를 다시 짜는 것은 결과가 같을까요?** [한 명만 바꾸는 실험](https://github.com/estona815/queuecast/tree/e72e14461db3e2af9bd785de2502ec9841b8aa18)에서 **At midnight**를 고르고 **Does the midnight result depend on one clock change?**를 엽니다. 11월 2일을 뺀 같은 91일을 비교합니다. 원래 근무표에서는 13건 줄지만 이후 여섯 일요일을 다시 계산하면 57건 늘어납니다. 12월 7일과 14일이 각각 36건과 34건의 차이를 만듭니다. 하루 전체를 교체했으므로 시계 변경만의 영향은 분리할 수 없습니다.
 
 ## 3. InkBridge · 같은 손상을 짝지어 설계 순위가 바뀌는 이유 찾기
 
@@ -64,6 +94,8 @@
 다섯 가지 풀이로 합성 답안 1,458개를 검사했습니다. 두 풀이가 남은 24개 중 가장 좋은 고정 질문은 18개를 구별했고, 남은 풀이에 따라 질문을 고르면 24개 모두 구별했습니다. **빠진 문제를 다시 물어도 24개 모두 구별됩니다.** 새 질문의 장점은 다른 숫자로 확인할 수 있다는 점입니다. 실제 수업에서의 학습 효과는 측정하지 않았습니다.
 
 [실험 ZIP](https://github.com/estona815/pairprobe-constructed-2026/archive/c92f044bfce00b600dd643f4ffa3034355da5271.zip)을 풀고 `python3 -B fresh.py`를 실행하면 994개 질문을 비교한 결과가 나옵니다.
+
+추가 질문이 어려울 때는 [8문항 인쇄 실험](https://estona815.github.io/pairprobe-constructed-2026/cards.html#fixed)을 엽니다. 2번이 비어 있고 3번이 잘못 기록된 예시입니다. 7번까지는 두 풀이가 맞지만 8번에서 0.4를 선택하면 자릿값 풀이만 남습니다. 각 규칙을 일관되게 적용하고 누락과 오기록이 각각 하나 이하일 때의 결과입니다. [검증한 버전](https://github.com/estona815/pairprobe-constructed-2026/blob/fa5f5d30430bd23236c4849201a86470e237205e/cards.html)
 
 ---
 

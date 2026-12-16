@@ -13,13 +13,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 4039,
-      "sha256": "e35b8a82c8e89ef221ec4c86977c2f0701e39d27430a5ecf7eb5a8a711e9e683"
+      "bytes": 4565,
+      "sha256": "c4cc5e1ed4a864cecc5137e76722bce81464488bb03aac648fcc53f157518513"
     },
     {
       "path": "README.md",
-      "bytes": 9130,
-      "sha256": "32ecfcb6f2c486065fea89b8031affc91f7c36f19e5f5cf132d05a75aa1a0f83"
+      "bytes": 9640,
+      "sha256": "93bbcb5060a82425ad4697ea292cc5097c5aae3a1772e7092c20e053f7756a77"
     },
     {
       "path": "case-studies/CANONLOOP.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 6942,
-      "sha256": "175bf23d9c6fb707967a966452fa6a64f2b97c9503be07fdeeaf0aefb6ca4819"
+      "bytes": 10156,
+      "sha256": "9e853af4f0224d9021a75ea923c2183845e2ea900ba019c8b5be1cbeedb204d5"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -240,6 +240,11 @@
       "path": "scripts/policy.test.mjs",
       "bytes": 3211,
       "sha256": "612f0ce604cc20c26073a715ba14b8d46196a7179ad8b4e4a1f390a341a011f5"
+    },
+    {
+      "path": "scripts/shiftleaf_regression.py",
+      "bytes": 3345,
+      "sha256": "b53d6e5067b4a9c63689729872466afba930d54bd9dc294dd37924f54c45bcfa"
     },
     {
       "path": "scripts/test_cost_model.py",

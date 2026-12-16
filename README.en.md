@@ -8,6 +8,10 @@ I study Mechatronics at Korea Polytechnics, Seoul Jeongsu Campus, with graduatio
 
 [한국어 포트폴리오](README.md) · [Resume in Korean](docs/RESUME_QA_KO.md) · [Project guide](docs/PROJECT_INDEX.md) · [Recognition and evidence](docs/ACHIEVEMENTS.md)
 
+## Reproduce a clock defect
+
+Entering `15.000000001` minutes in Shiftleaf produced `09:24.99999999900001` on the departure card. The [Playwright regression](scripts/shiftleaf_regression.py) fetches two pinned HTML files, checks their SHA-256 hashes and runs both offline. It checks field focus, recovery without losing progress and a departure on the previous day. [Setup and evidence](case-studies/devpost-qa.md#clock-replay). OpenAI Codex assisted with implementation, tests and documentation. All schedules are fictional.
+
 ## Featured recognition · Jeonju Mayor's Award
 
 **최우수상 (Jeonju Mayor's Award)** in Jeonju City's **2026 Population Innovation Project Citizen Policy Proposal Competition**.
@@ -47,4 +51,4 @@ The documented **November 3, 2026** checks recorded **112/112** Company Workbenc
 
 The case studies describe individual responsibilities, AI assistance, code references and validation boundaries. [Contribution and AI use](docs/EVIDENCE.md)
 
-Updated **2026-11-26**. Historical test dates remain attached to their original results.
+Updated **2026-12-16**. Historical test dates remain attached to their original results.

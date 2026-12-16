@@ -11,6 +11,10 @@
 
 **[이력서](docs/RESUME_QA_KO.md)** · [프로젝트 안내](docs/PROJECT_INDEX.md) · [수상·선정 근거](docs/ACHIEVEMENTS.md) · [English](README.en.md)
 
+**[QA 재현 실습 · 출발 시각에 소수점이 찍힌 이유](case-studies/devpost-qa.md#clock-replay)**
+
+Shiftleaf에서 이동 시간으로 `15.000000001`분을 입력하자 출발 시각이 `09:24.99999999900001`로 표시됐습니다. 수정 후에는 입력한 값을 보존하고 정수 분 단위로 고치도록 안내합니다. [Playwright 테스트](scripts/shiftleaf_regression.py)가 수정 전후를 비교하고 기존 체크 표시와 자정 전후의 날짜 안내까지 확인합니다.
+
 [**Devpost 검증 사례 4건과 비현금 후원사상 2건**](case-studies/devpost-qa.md) · [QueueCast 실행](https://estona815.github.io/queuecast/) · [재현용 소스 ZIP](https://github.com/estona815/queuecast/archive/798769dd625b16e9928f54567e9f994132785b64.zip)
 
 **QueueCast에서 하루를 빼도 결론이 같을까?** 뉴욕시 311 민원 건수에 가상의 210명 근무표를 적용해 하루 최대 한 명의 근무조를 변경했습니다. 자정에 미처리 업무를 이관하면 2025년 4분기 이관량이 13건 줄지만, 10월 22일만 집계에서 빼면 35건 늘어납니다. 매시간 이관하면 어느 하루를 빼도 795~877건 줄었습니다. 실제 기관의 운영 효과는 측정하지 않았습니다.
@@ -121,5 +125,5 @@
 
 </details>
 
-문서 갱신: 2026-11-26 · 기술 테스트의 실행일·범위는 각 검증 기록에 따릅니다.
+문서 갱신 2026-12-16 · 기술 테스트의 실행일·범위는 각 검증 기록에 따릅니다.
 
