@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 13885,
-      "sha256": "8813487a77450df11848ee222eba64158f82ea2f30fcebb25be4a79c34c0783e"
+      "bytes": 15703,
+      "sha256": "0dc6d49371f069e8f0ab9f71d82b23b3127b6b4fea17214faae52829e21dce79"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -260,6 +260,11 @@
       "path": "scripts/test_cost_model.py",
       "bytes": 1992,
       "sha256": "4cb1454683cfa2d368a6788883c43748242c4534f96122216299e93c3ef8882d"
+    },
+    {
+      "path": "scripts/touch_replay.py",
+      "bytes": 3420,
+      "sha256": "f7eb3978280864e830b7030737aeff397f5fbbf1f9864b8e03c4e8ba59a91fdc"
     },
     {
       "path": "scripts/validate_portfolio.py",

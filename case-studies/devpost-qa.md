@@ -75,6 +75,21 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 [테스트 코드](../scripts/shiftleaf_regression.py) · [수정 내역](https://github.com/estona815/shiftleaf/compare/2ded2939e043699f91dd581fc4e9b4cc04c3d77c...5594eec23e61107f1a30e9a35b429f6ef30f66db)
 
+### 터치 두 번에 두 단계가 사라지는 오류
+
+강의실 위치를 확인한 뒤 출발 시각을 읽으려는 상황입니다. 첫 단계의 완료 버튼을 같은 자리에서 빠르게 두 번 누르면 WebKit 26.4에서 출발 안내가 사라지고 모든 항목이 완료로 표시됐습니다. 마우스 더블클릭 테스트만으로는 이 오류가 드러나지 않았습니다.
+
+| 같은 화면 좌표에 두 번 탭 | 수정 전 | 수정 후 |
+| --- | --- | --- |
+| Chromium 148 | Leave by 09:25 | Leave by 09:25 |
+| WebKit 26.4 | All checked. | Leave by 09:25 |
+
+두 번째 클릭에서 WebKit이 보고한 클릭 횟수는 1이었습니다. 수정본은 터치 시작 좌표와 시각을 비교합니다. 체크리스트에서 300ms 미만의 간격으로 16 CSS 픽셀 이내를 다시 누르면 한 번으로 처리합니다. 의도적으로 빠르게 누른 경우에도 다음 단계를 진행하려면 한 번 더 눌러야 할 수 있습니다.
+
+[수정 전후 코드](https://github.com/estona815/shiftleaf/compare/6265e05b525886252f2c6f7f028fbb09ad2fb58c...3186c37ecd53704fe41021b1f63b622af7ef64e2) · [재현 스크립트](../scripts/touch_replay.py)
+
+위에서 설치한 두 브라우저로 저장소 루트에서 `python3 -B scripts/touch_replay.py`를 실행합니다. 스크립트는 두 버전의 파일 해시를 확인하고 320·390·820px 화면에서 같은 위치를 연속으로 누릅니다. 첫 동작 뒤 버튼이 움직일 수 있어 두 번째 탭에도 첫 좌표를 사용합니다. 수정본에서는 출발 시각에 초점이 남는지, 400ms 뒤 다시 누르면 완료되는지, Enter와 Space로 되돌릴 수 있는지 확인합니다. Playwright가 터치 입력을 모사했으며 실기기와 보조공학 기기에서는 검증하지 않았습니다.
+
 ## 2. QueueCast · 근무시간이 다른 배치안을 공정하게 비교하기
 
 [실행하기](https://estona815.github.io/queuecast/) · [검증한 코드](https://github.com/estona815/queuecast/tree/6207961bc0f36813812d60edb57083fc850e374c) · [출품 설명](https://devpost.com/software/queuecast)
