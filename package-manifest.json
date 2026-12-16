@@ -13,13 +13,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 1478,
-      "sha256": "db9ca317ca854d9a24deeee899d6b139e88fd8549cefca6705487624bd781b86"
+      "bytes": 4039,
+      "sha256": "e35b8a82c8e89ef221ec4c86977c2f0701e39d27430a5ecf7eb5a8a711e9e683"
     },
     {
       "path": "README.md",
-      "bytes": 4288,
-      "sha256": "c345c5e794bd9aa3bbfb9f0d04eb80e81f079b0d5961ea862c204beed407b3b8"
+      "bytes": 9130,
+      "sha256": "3f2bb7beb7f17fd8db59ed7e2c5d7fee71a195cf9b5ec1c0eb324fa5e95458ca"
     },
     {
       "path": "case-studies/CANONLOOP.md",
@@ -32,9 +32,19 @@
       "sha256": "8f05bdc6f4bf531c82f08d21d8f3bcb65271a3fea377c7e39ee24f89f064f926"
     },
     {
+      "path": "case-studies/company-workbench.md",
+      "bytes": 5205,
+      "sha256": "f35819193e49e1db7a68a1d8eccb1274bfa8a86bcfb1800d7fcf87b5d073c88a"
+    },
+    {
       "path": "case-studies/contextpatch-ai-datahub-2026.md",
       "bytes": 1387,
       "sha256": "b6189c6a28037bc1b611b56c945924f2e1b45ff4fc4e60ea0cfb6710d54e4940"
+    },
+    {
+      "path": "case-studies/devpost-qa.md",
+      "bytes": 5065,
+      "sha256": "f041204bd1cc5b96217e3758490725ae15754bda622d5a16503e20bf6b138201"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -43,8 +53,23 @@
     },
     {
       "path": "case-studies/glyphcheck.md",
-      "bytes": 1333,
-      "sha256": "82e057f167f21daba7a5e4f901660bc8f732fb3987d3e7e033d9afa1c63e371d"
+      "bytes": 4069,
+      "sha256": "6c29775a754942301ea79fb6589cfae9250ba3d5564b9de4aa2ac288b7d667db"
+    },
+    {
+      "path": "case-studies/j-shift-90.md",
+      "bytes": 2593,
+      "sha256": "33d2b6af33d70716647daf5e2394f775f04c2ada782301713511e2c80349298a"
+    },
+    {
+      "path": "case-studies/labquiet.md",
+      "bytes": 3852,
+      "sha256": "2941962fa5cd1b00746b9959141721370ab711ebff06341aad6aad88541a5c53"
+    },
+    {
+      "path": "case-studies/nutronics.md",
+      "bytes": 3345,
+      "sha256": "fd09a9e854c4bfa513b3d47452adc99b2e473da93d24cf92c7ee93c85adab0dd"
     },
     {
       "path": "case-studies/q-flow-quantum-manufacturing-reframe.md",
@@ -60,6 +85,11 @@
       "path": "case-studies/study-merge.md",
       "bytes": 1197,
       "sha256": "8cf30b991dc81d89b2ef11195c05d1f7186adc6a4a6f10027eee17534a04db93"
+    },
+    {
+      "path": "case-studies/the-weather-archive.md",
+      "bytes": 2173,
+      "sha256": "0ff5b4d07469b4187346acfe810401587f3fce015fa1b99df046e2542f7ffe1f"
     },
     {
       "path": "case-studies/ttareungi-monthly-audit-2026-koreashe95427.md",
@@ -78,8 +108,8 @@
     },
     {
       "path": "docs/ACHIEVEMENTS.md",
-      "bytes": 2520,
-      "sha256": "2d643caa7f1945e8ce94117125fb47c89669e2b7f625e8ada26867cdde77e2de"
+      "bytes": 9924,
+      "sha256": "a8e5347c7438c635410dc67f646a2cf11fa48ef4739a91032c21391b444ad80d"
     },
     {
       "path": "docs/EVIDENCE.md",
@@ -93,13 +123,28 @@
     },
     {
       "path": "docs/PROJECTS.md",
-      "bytes": 17953,
-      "sha256": "8cce9c82e7bba624af18bff9e9ab68a83dfaf6149012dfb210954e59db7150f6"
+      "bytes": 18124,
+      "sha256": "4a58d875e050103f5c779d0a43adc51329e689f76450a15e674a0881ad313297"
+    },
+    {
+      "path": "docs/PROJECT_INDEX.md",
+      "bytes": 11969,
+      "sha256": "358f7faead59a7d7c68651eda9fa8f0120deb626b243107f10c9aa8fb861b9f1"
+    },
+    {
+      "path": "docs/RESUME_QA_KO.md",
+      "bytes": 5053,
+      "sha256": "72568f0d7b09b137d79fecf4606aebe874d89052ff944f0ecb9a4ecd2969e655"
+    },
+    {
+      "path": "docs/RESUME_ROBOT_OPS_KO.md",
+      "bytes": 5526,
+      "sha256": "a35ce447d67db9116c73f35f2beff0e2d5d98b984cfcaa3424e4cf96055d0758"
     },
     {
       "path": "docs/ROLE_GUIDE.md",
-      "bytes": 1636,
-      "sha256": "9964af1d22f5d6220bb0e15c0f9e12cf7ba495486873e0e653e03f5d325a9bd1"
+      "bytes": 3323,
+      "sha256": "0c3e24bc5bc2b92d5f40bb21f504a0e341710d565ee2df7f25a21b3c74c76f76"
     },
     {
       "path": "docs/TIMELINE.md",
@@ -108,8 +153,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 2680,
-      "sha256": "d8b4354ce0022e7155b3b5dfca46b09961adc45f7c794f78d2d6a6eeabf0a62d"
+      "bytes": 5893,
+      "sha256": "1368222f92a323f579499ac1b57c18617cd61f68959fea9f6567c5e16074f8a8"
     },
     {
       "path": "evidence/public-claims.csv",
@@ -117,9 +162,39 @@
       "sha256": "3fcd4cfded88891a2e82f9332d9b290ec5485425067eb5ea774cdca13f2b1f23"
     },
     {
+      "path": "evidence/public-repositories-20261103.json",
+      "bytes": 23503,
+      "sha256": "3241236a92452a17cb595fa9f0580210bce3caae97a03328f64da87bf9213287"
+    },
+    {
+      "path": "evidence/public-repositories-20261106.json",
+      "bytes": 14258,
+      "sha256": "7090f47a8ca5df3578daadc657f04b2b33d81e3da2cb06eeb3bb8eec212fba86"
+    },
+    {
       "path": "evidence/repositories.json",
       "bytes": 30580,
       "sha256": "ca2548ac37fda37cdc7c6f063b290cd888d74b57ee266a1d12116220c4064d37"
+    },
+    {
+      "path": "evidence/validation-20261103/glyphcheck-frontend-regression.log",
+      "bytes": 1228,
+      "sha256": "7cdd15e20ad719c556a9106be0718517febc77033f4d23a6ef2b65231b1c9649"
+    },
+    {
+      "path": "evidence/validation-20261103/source-manifest.json",
+      "bytes": 7875,
+      "sha256": "a4b140df1841a402a75d50785dc161c207e3a477673860787ac0ec315b5447e3"
+    },
+    {
+      "path": "evidence/validation-20261103/summary.json",
+      "bytes": 1876,
+      "sha256": "b22196978b9fe7fdb585fe1097edebc6cdba48f90ec5125f62b616e9f3387022"
+    },
+    {
+      "path": "evidence/validation-20261103/workbench-node-tests-detailed.tap",
+      "bytes": 22903,
+      "sha256": "96e481f289d3257d838d9bafc0d4998bd28a8b4df962587b06786245d3bde985"
     },
     {
       "path": "evidence/validation.json",
@@ -155,6 +230,11 @@
       "path": "samples/source-manifest.json",
       "bytes": 1174,
       "sha256": "f872b70b6290c52c4fcc2a915aceac416438b2671a332bf81430658ae8726c8b"
+    },
+    {
+      "path": "scripts/labquiet_replay.py",
+      "bytes": 3814,
+      "sha256": "842743c152896eaedc80500997e718d9e046a5818a4b6a3c3fd4c67f16dad660"
     },
     {
       "path": "scripts/policy.test.mjs",
