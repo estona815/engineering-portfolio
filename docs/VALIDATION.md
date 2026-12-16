@@ -1,5 +1,25 @@
 # 검증 기록
 
+<a id="devpost-replay"></a>
+## 2026-12-17 · Devpost 출품작 9개 브라우저 검증
+
+[검증한 스크립트와 파일 목록](https://github.com/estona815/engineering-portfolio/tree/529fe889321f8b1059773df9bc05620cd7543a68/scripts) · [앱별 입력과 기대 결과](../case-studies/devpost-qa.md#demo-checks)
+
+```sh
+python3 -B scripts/demo_checks.py --webkit --compare-live
+python3 -B scripts/touch_replay.py
+```
+
+Playwright의 Chromium 148.0.7778.96과 WebKit 26.4에서 실행했습니다. 공개 배포 파일 18개의 내용은 [고정 버전별 SHA-256 목록](../scripts/demo_assets.json)과 일치했습니다. 동작 검사는 고정한 파일을 브라우저에 제공해 실행했습니다.
+
+| 검사 | Chromium | WebKit |
+|---|---|---|
+| 앱별 핵심 동작 | 9개 통과 | 9개 통과 |
+| Shiftleaf 수정 전 연속 탭 | 3개 너비 모두 출발 시각 유지 | 3개 너비 모두 두 단계 완료 |
+| Shiftleaf 수정 후 연속 탭 | 3개 너비 모두 출발 시각 유지 | 3개 너비 모두 출발 시각 유지 |
+
+터치 검사는 같은 좌표에서 시작한 두 입력을 모사했습니다. 실기기 검증과 전체 기능 검사는 범위에 포함하지 않았습니다.
+
 ## 2026-11-06 포트폴리오 문서 정리
 
 프로필·국문·영문 소개와 두 이력서의 수상 표기를 **최우수상(전주시장상)**으로 맞추고, 「J-Shift 90」 정책 제안 사례를 추가했습니다. 공개 저장소 탐색 목록을 [2026-11-06 메타데이터](../evidence/public-repositories-20261106.json)로 갱신했습니다.

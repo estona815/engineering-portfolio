@@ -101,6 +101,7 @@ Shiftleaf에서 이동 시간으로 `15.000000001`분을 입력하자 출발 시
 |---|---|
 | **국제 AI 아트 수상** | **International AI Awards 2026 · Best AI Art · Silver Prize / Silver Winner** — The Weather Archive (2026.11.21) |
 | **정책 제안 수상** | **전주시 2026 인구혁신 프로젝트 시민 정책 제안 공모 최우수상(전주시장상) · J-Shift 90** |
+| 개발 해커톤 후원사상 | [SlipSort · VisitWeave 비현금 후원사상 2건](docs/ACHIEVEMENTS.md#devpost-awards) |
 | 개발 해커톤 | **Build Beyond Hackathon · FitShadow · Top 20 Finalists** |
 | 플랫폼 심사 | **앱인토스 「싸괄」·「대신」 앱 버전 승인** |
 | 아이디어 | **코레일유통 2026 대국민 아이디어 공모전 수상** |
@@ -127,5 +128,5 @@ Shiftleaf에서 이동 시간으로 `15.000000001`분을 입력하자 출발 시
 
 </details>
 
-문서 갱신 2026-12-16 · 기술 테스트의 실행일·범위는 각 검증 기록에 따릅니다.
+문서 갱신 2026-12-17 · 기술 테스트의 실행일·범위는 각 검증 기록에 따릅니다.
 

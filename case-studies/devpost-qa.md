@@ -80,6 +80,7 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 [테스트 코드](../scripts/shiftleaf_regression.py) · [수정 내역](https://github.com/estona815/shiftleaf/compare/2ded2939e043699f91dd581fc4e9b4cc04c3d77c...5594eec23e61107f1a30e9a35b429f6ef30f66db)
 
+<a id="touch-replay"></a>
 ### 터치 두 번에 두 단계가 사라지는 오류
 
 강의실 위치를 확인한 뒤 출발 시각을 읽으려는 상황입니다. 첫 단계의 완료 버튼을 같은 자리에서 빠르게 두 번 누르면 WebKit 26.4에서 출발 안내가 사라지고 모든 항목이 완료로 표시됐습니다. 마우스 더블클릭 테스트만으로는 이 오류가 드러나지 않았습니다.

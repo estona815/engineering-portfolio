@@ -60,7 +60,7 @@ The documented **November 3, 2026** checks recorded **112/112** Company Workbenc
 
 ## Finalist selection and platform approval
 
-- **Build Beyond Hackathon:** FitShadow, **Top 20 Finalists**.
+- **Build Beyond Hackathon:** [FitShadow](https://devpost.com/software/fitshadow-tolerance-ghost-lab), **Top 20 Finalists**.
 - **Apps in Toss:** **싸괄 version 20260703-3** and **대신 version 20260718-7** approved.
 - Other review-stage selections and educational admission are documented with their exact status in [the evidence register](docs/ACHIEVEMENTS.md).
 
