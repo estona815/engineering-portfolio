@@ -210,6 +210,8 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 **같은 이동 비용에서 누가 더 받는가** · 목표를 90%, 언어를 en, 수준을 1로 바꾸고 두 권을 선택합니다. 이전에는 두 권 모두 Alder로 갔습니다. 이제 Alder가 3/5에서 4/5가 되면 남은 한 권은 2/3인 Birch로 갑니다. 두 경우 모두 기존 책 이동은 0권입니다. [독립 비교 코드](https://github.com/estona815/cratefair-genhacks-2026/blob/6a3df271c084919017b7984daf7cb676112a0c17/equal_moves.py)는 최소 이동 조건을 만족하는 교실별 배분 수량을 열거해 결과를 대조합니다.
 
+**한 권을 받을 때 두 화면의 안내가 일치하는가** · 단권 안내는 먼저 찾은 교실을 선택했고 수량별 미리보기는 같은 이동 비용에서 충족률이 낮은 교실을 우선했습니다. [두 화면을 비교하는 테스트](https://github.com/estona815/cratefair-genhacks-2026/blob/7dc1de0c0a0f5a9edd177df0b86b6733b57612ce/one_copy.py)에서 한 권을 수용할 수 있는 합성 사례 2,661건 중 수혜 교실이 다른 경우가 334건이었습니다. 두 화면에 같은 배분 규칙을 적용한 뒤 이 사례들에서 불일치가 사라졌습니다.
+
 ## 10. Repeat Window · 화면의 시간 차이가 저장된 파일에도 남는가
 
 [실행](https://estona815.github.io/repeat-window/) · [파형 실험](https://github.com/estona815/repeat-window/blob/c4a128003e3308993e5d69be83d880b617d7851b/timing.py)
