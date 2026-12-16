@@ -12,6 +12,13 @@ I study Mechatronics at Korea Polytechnics, Seoul Jeongsu Campus, with graduatio
 
 Entering `15.000000001` minutes in Shiftleaf produced `09:24.99999999900001` on the departure card. The [Playwright regression](scripts/shiftleaf_regression.py) fetches two pinned HTML files, checks their SHA-256 hashes and runs both offline. It checks field focus, recovery without losing progress and a departure on the previous day. [Setup and evidence](case-studies/devpost-qa.md#clock-replay). OpenAI Codex assisted with implementation, tests and documentation. All schedules are fictional.
 
+## Devpost sponsor awards
+
+- [VisitWeave](https://devpost.com/software/visitweave) links each question for a medical appointment to the note behind it. [Open the app](https://estona815.github.io/visitweave-univabio-2026/) and trace a question back to its source. UnivaBio awarded **Tin Computer Growth Credits (TOP 100 PROJECTS)**.
+- [SlipSort](https://devpost.com/software/slipsort) lets people check appointment details against the original notice before exporting a calendar entry. [Watch the demo](https://www.youtube.com/watch?v=VHm4uzvJTK4). DSH Hacks V2 awarded **Tin Computer Growth Plan** to up to 100 eligible teams.
+
+Both awards offer service credits. Receipt is unconfirmed. [Award galleries and QA examples in Korean](case-studies/devpost-qa.md)
+
 ## Featured recognition · Jeonju Mayor's Award
 
 **최우수상 (Jeonju Mayor's Award)** in Jeonju City's **2026 Population Innovation Project Citizen Policy Proposal Competition**.

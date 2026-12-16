@@ -2,6 +2,15 @@
 
 **2026-11-26 갱신.** 확인된 공모전 수상·입선·행운상·당선 8건, 대회 심사 통과·파이널리스트 3건, 교육생 선발 1건, 앱 버전 승인 2건을 정리했습니다. 개별 통지·공개 발표 등 확보한 증빙을 대조했으며, 정확한 등급과 확인된 단계를 그대로 표기합니다.
 
+## Devpost 비현금 후원사상 2건
+
+2026년 12월 17일 정리한 두 건은 위 11월 26일 집계에서 제외했습니다. 두 상의 혜택은 서비스 크레딧이며 실제 지급 여부는 확인되지 않았습니다.
+
+| 수상 통지일 | 대회 및 공식 명단 | 작품과 시연 | 후원사상 |
+|---|---|---|---|
+| 2026-11-25 | [DSH Hacks V2](https://dsh-hacks-v2.devpost.com/project-gallery) | [SlipSort](https://devpost.com/software/slipsort) · [예약 원문과 일정 대조 영상](https://www.youtube.com/watch?v=VHm4uzvJTK4) | Tin Computer Growth Plan · 최대 100개 적격 팀 대상 |
+| 2026-11-11 | [UnivaBio](https://univabio.devpost.com/project-gallery) | [VisitWeave](https://devpost.com/software/visitweave) · [진료 질문과 메모 대조 앱](https://estona815.github.io/visitweave-univabio-2026/) | Tin Computer Growth Credits (TOP 100 PROJECTS) |
+
 ## 수상과 입선·당선
 
 | 기준일 | 대회 | 확인된 결과 | 확인 근거 |

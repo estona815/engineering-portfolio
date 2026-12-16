@@ -13,8 +13,8 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 4565,
-      "sha256": "c4cc5e1ed4a864cecc5137e76722bce81464488bb03aac648fcc53f157518513"
+      "bytes": 5325,
+      "sha256": "a53f0d278667c980e98655f0cc193cc14c422028feb0d0caedd0024ce9ae1737"
     },
     {
       "path": "README.md",
@@ -108,8 +108,8 @@
     },
     {
       "path": "docs/ACHIEVEMENTS.md",
-      "bytes": 9924,
-      "sha256": "a8e5347c7438c635410dc67f646a2cf11fa48ef4739a91032c21391b444ad80d"
+      "bytes": 10815,
+      "sha256": "6c2be50d17036784b420b2953316356bc687882386fc018ddd3fee59ef689d86"
     },
     {
       "path": "docs/EVIDENCE.md",
