@@ -13,13 +13,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 6492,
-      "sha256": "35b81b109a4fff095041e84b53df37fa6f0db6919dee26a008156a9e080ea814"
+      "bytes": 6852,
+      "sha256": "af24be98590ea92a2b8e8c454eac2d6efa88f650a9a41643f62a2dafcc1dd8be"
     },
     {
       "path": "README.md",
-      "bytes": 10135,
-      "sha256": "f6ff2ae6fe686e8a9cd3b7d7906d2aac8e82a5fa89de65cab81361474924a0f7"
+      "bytes": 10137,
+      "sha256": "f05fb0399678725052287d3060ca2a9274ee1f298d0b74a092d8891434f13f95"
     },
     {
       "path": "case-studies/CANONLOOP.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 19550,
-      "sha256": "be891aaf5a7ee57694ccfe56a6000d43d12ae116c2b4ace4d8525c5170080c3e"
+      "bytes": 21872,
+      "sha256": "5f46431210ad1732faf46d1676ab558e72e07de6e64eb38af454f0dc5b08587d"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -133,8 +133,8 @@
     },
     {
       "path": "docs/RESUME_QA_KO.md",
-      "bytes": 6636,
-      "sha256": "c46721c71e6b5c7b0ccfff6ce4959f479b4819b64be6e2176268c27c82ed28f9"
+      "bytes": 6637,
+      "sha256": "a2efd7a7b507cb3660cfdf53b81da61f6435ddd173070fe77345d32f4deeec33"
     },
     {
       "path": "docs/RESUME_ROBOT_OPS_KO.md",
@@ -153,8 +153,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 7104,
-      "sha256": "2597a3622fb0edf072574eb8c91fcb226b67eb8dc606fc7e24b6557b73efedd8"
+      "bytes": 7347,
+      "sha256": "e32b81f901f8c7ab3236bdc730f4135f9df925261631dd3b13f548a25502be56"
     },
     {
       "path": "evidence/public-claims.csv",
@@ -233,13 +233,13 @@
     },
     {
       "path": "scripts/demo_assets.json",
-      "bytes": 2886,
-      "sha256": "f1f04477f0d13032f94f94f037345a068708c4fbcb42072d3067f829890cbdfb"
+      "bytes": 4033,
+      "sha256": "3895dc4a03ca8693464c6a2b3afbaef671f50673f788bf006c4ba400ac22c7f5"
     },
     {
       "path": "scripts/demo_checks.py",
-      "bytes": 7258,
-      "sha256": "c12ce47efe2ac3b7c618ade38a7625b5837af5668b32a0035c8494cd2b125cd2"
+      "bytes": 9299,
+      "sha256": "5903d87ac76be6a850d7533310f2118ecde9948fdaa8182c3c01a5cc23caf3d0"
     },
     {
       "path": "scripts/labquiet_replay.py",

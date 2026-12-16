@@ -2,7 +2,7 @@
 
 [포트폴리오 홈](../README.md) · [전체 프로젝트](../docs/PROJECT_INDEX.md) · 2026년 12월 17일 기준
 
-**같은 강의실을 두 번 확인하게 되는 오류부터, 실험 조건 하나로 설계 순위가 바뀌는 경우까지.** 아래 아홉 예시는 설치나 로그인 없이 브라우저에서 재현할 수 있습니다. 수상 내역은 별도로 표시했습니다.
+**같은 강의실을 두 번 확인하게 되는 오류부터, 실험 조건 하나로 설계 순위가 바뀌는 경우까지.** 아래 열한 예시는 설치나 로그인 없이 브라우저에서 재현할 수 있습니다. 수상 내역은 별도로 표시했습니다.
 
 ## 후원사상 2건
 
@@ -14,7 +14,7 @@
 두 상 모두 서비스 크레딧을 제공하는 비현금 후원사상입니다. 지급 여부는 확인되지 않았습니다.
 
 <a id="demo-checks"></a>
-## 아홉 사례를 한 번에 확인하기
+## 열한 사례를 한 번에 확인하기
 
 | 앱 | 재현할 동작 | 기대 결과 |
 |---|---|---|
@@ -27,8 +27,10 @@
 | [MotifMargin](https://estona815.github.io/motifmargin/) | 높이 150cm, 원단 길이 351.94cm 입력 | 표본은 모두 통과하지만 전체 구간에서 0.06cm 부족 |
 | [Pulse Interval Lab](https://estona815.github.io/pulse-interval-lab/area.html) | 첫 격자를 5µs 이동 | 조건을 만족하는 점의 비율이 60%에서 40%로 변해도 면적 비율은 45.07% 유지 |
 | [CrateFair](https://estona815.github.io/cratefair-genhacks-2026/packing.html) | 67%, es, 수준 4에서 기부 수량을 1권에서 2권으로 변경 | 최소 이동 1권에서 3권으로 증가, 포장 명세 유지 |
+| [Repeat Window](https://estona815.github.io/repeat-window/) | Pulse + Pad에서 누적 시간 제한을 켜고 WAV 저장 | 64회 반복 오차가 42.67ms에서 8ms로 감소하고 19,197프레임 저장 |
+| [Facade Ray](https://estona815.github.io/facade-ray/) | 차광막을 3.90m로 설정하고 먼 지점의 경계 광선을 재현 | 반올림한 각도와 원래 각도의 판정 차이 확인 |
 
-[실행 스크립트](../scripts/demo_checks.py)는 [고정 버전 목록](../scripts/demo_assets.json)에 지정한 공개 파일 18개를 GitHub에서 받고 SHA-256을 대조합니다. 브라우저는 검증된 파일을 메모리에서 읽습니다. 버전이나 내용이 바뀌어 검증에 실패하면 실행을 중단합니다. 위 링크는 이후 갱신될 수 있습니다.
+[실행 스크립트](../scripts/demo_checks.py)는 [고정 버전 목록](../scripts/demo_assets.json)에 지정한 공개 파일 28개를 GitHub에서 받고 SHA-256을 대조합니다. 브라우저는 검증된 파일을 메모리에서 읽습니다. 버전이나 내용이 바뀌어 검증에 실패하면 실행을 중단합니다. 위 링크는 이후 갱신될 수 있습니다.
 
 ```sh
 python3 -m pip install playwright==1.60.0
@@ -165,7 +167,7 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 <a id="fabric"></a>
 ## 7. MotifMargin · 표본 사이에서 원단이 부족해지는 경우
 
-[실행](https://estona815.github.io/motifmargin/) · [계산식과 재현 코드](https://github.com/estona815/motifmargin/tree/72a430464039982e38eff651d40495d8bb7ccf79#a-repeat-between-measurements) · [출품 설명](https://devpost.com/software/motifmargin)
+[실행](https://estona815.github.io/motifmargin/) · [계산식과 재현 코드](https://github.com/estona815/motifmargin/tree/97cd7ff488146e7947098bdbd6fd354e04a8ce17#a-repeat-between-measurements) · [출품 설명](https://devpost.com/software/motifmargin)
 
 1. **Measurements**에서 완성 높이를 150cm로 설정합니다. 위아래 여유는 각각 5cm, 무늬 반복 길이는 32cm로 둡니다.
 2. **Edit roll**을 눌러 351.94cm를 입력합니다. 31.90~32.10cm에서 0.01cm 간격으로 고른 21개 값은 전부 통과하지만 전체 구간을 고려하면 0.06cm가 부족합니다.
@@ -189,6 +191,28 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 한 권을 받으면 기존 책 한 권만 옮기면 됩니다. 두 권을 받으면 Willow에서 Alder로 두 권을 보내고 Alder에서 Birch로 한 권을 옮겨야 합니다. 자동 검사는 최소 이동 수가 1에서 3으로 바뀌는지, 미리보기가 기존 포장 명세를 그대로 유지하는지 확인합니다. 합성 예시이며 실제 작업 시간이나 이동 거리는 측정하지 않았습니다.
 
+## 10. Repeat Window · 화면의 시간 차이가 저장된 파일에도 남는가
+
+[실행](https://estona815.github.io/repeat-window/) · [파형 실험](https://github.com/estona815/repeat-window/blob/c4a128003e3308993e5d69be83d880b617d7851b/timing.py)
+
+**Pulse + Pad**를 선택하고 탐색 범위를 ±5ms로 둡니다. 각 설정에서 **Save selected WAV**로 내려받은 파일을 비교합니다. 재생을 시작할 필요는 없습니다.
+
+| 적용한 제한 | 스테레오 프레임 | 64회 연속 반복 후 원본보다 빨라진 시간 |
+|---|---:|---:|
+| 없음 | 19,184 | 42.67ms |
+| 누적 10ms | 19,197 | 8ms |
+| 누적 10ms와 채널별 경계 변화 제한 | 19,200 | 0ms |
+
+저장 파일에서 헤더와 실제 오디오 바이트 수를 따로 확인합니다. 24kHz에서 원본보다 3프레임 짧아지면 64회 반복 시 192프레임, 즉 8ms 차이가 납니다. 이 합성 예시에서 시간 차이가 줄어도 한 채널의 경계 변화가 커질 수 있습니다. 음질 선호도는 측정하지 않았습니다.
+
+## 11. Facade Ray · 표시용 반올림이 판정을 바꾸는 경우
+
+[실행](https://estona815.github.io/facade-ray/) · [검증한 코드](https://github.com/estona815/facade-ray/tree/3100344aee128445cc25f19debc676322502af89)
+
+**Screen interception**에서 차광막 높이를 3.90m로 바꿉니다. 보행 거리 비교를 열고 **Trace exact far ray**를 누르면 12m 지점에서 유리 상단의 반사광이 눈에 닿습니다. 화면에 보이는 19.29005°를 직접 입력하면 광선이 유리 상단을 벗어납니다.
+
+같은 버튼으로 원래 정밀도를 복원하고 차광막을 4.60m로 조정하면 반사광이 차단됩니다. **Restore start**를 누르면 처음 설정한 거리 8m와 관찰 조건으로 돌아가고 바꾼 차광막 높이는 유지되는지 확인합니다. 이 계산은 단면상의 경로만 다룹니다.
+
 ---
 
-**제작과 검증** · 위 아홉 사례는 출품 후 검증한 버전을 기준으로 작성했습니다. Codex가 코드와 검증 스크립트, 설명을 생성했습니다. 실행 사이트는 이후 갱신될 수 있어 각 항목에 검증 당시의 커밋을 연결했습니다.
+**제작과 검증** · 위 열한 사례는 출품 후 검증한 버전을 기준으로 작성했습니다. Codex가 코드와 검증 스크립트, 설명을 생성했습니다. 실행 사이트는 이후 갱신될 수 있어 각 항목에 검증 당시의 커밋을 연결했습니다.

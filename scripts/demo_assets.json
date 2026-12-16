@@ -53,7 +53,7 @@
   },
   {
     "repo": "motifmargin",
-    "commit": "72a430464039982e38eff651d40495d8bb7ccf79",
+    "commit": "97cd7ff488146e7947098bdbd6fd354e04a8ce17",
     "entry": "index.html",
     "files": {
       "index.html": "7dc972ad9834b80350488786a2533d4e9059ff2cfda22e80e4b56c3120427631",
@@ -61,7 +61,7 @@
       "mark.svg": "46819ab3c1f0c8589d9fcc285797d225b9746a0e2a63441ca82b963b9f16f56b",
       "cut-math.js": "9bb7ff2ef557bb1bb62e96269c609a9c2496ef64ec718eb9859c3c78dc464cec",
       "fabric.js": "3aa538582b454e9ee69868fde0883d995fe1d35954943178e77392c85dd832e7",
-      "app.js": "e4215ee23ee5e8859d0963013fc7a032fb3144a0c51ea8c1ec33c3cc96a722d4"
+      "app.js": "0825d68ceea5f1b177bd8333b098f65e02efac08e3a3b46571077db22ba76180"
     }
   },
   {
@@ -78,6 +78,30 @@
     "entry": "packing.html",
     "files": {
       "packing.html": "b3f772bd67186b438b46a7c1927b9a6f312232126066e47216ab9f43b02b24e6"
+    }
+  },
+  {
+    "repo": "repeat-window",
+    "entry": "index.html",
+    "commit": "c4a128003e3308993e5d69be83d880b617d7851b",
+    "files": {
+      "index.html": "10942fabdd8420d2ec91cf559370bdd1f1437093dbcbfb7ec8452ce22e55f619",
+      "styles.css": "627418e8754235a646c61d04b797e0d19bff58806c8cf4b1228eb15cf28ed165",
+      "fixtures.js": "d662e5d72b7863edb131637c84845b7c444a96551f7601bbafb6de57ec81493a",
+      "seam.js": "ebd19c3c5da7a1af9570cd05a01696787aebdbb2c9a2d6b1387433a59e34fecc",
+      "wav.js": "63a2dd5b5ad1c5e9454245ad95c180d1dbea97d5bffbcea37aab36e6ef316c83",
+      "app.js": "99586128490fd661aa8ea26ba09187a0f23e9ea0f9bf8b8c519927fbbced427d"
+    }
+  },
+  {
+    "repo": "facade-ray",
+    "entry": "index.html",
+    "commit": "3100344aee128445cc25f19debc676322502af89",
+    "files": {
+      "index.html": "942709a372fa488757d464a9d644e0358a604104650fdeff4e7f9ede512c17d6",
+      "styles.css": "b975541c86f8ae85dac6b78f2012769511166edfa48a6e4835101f7d007c1d5e",
+      "app.js": "e6d8700cbac69cbc81394f1ff98c34e9d478f07b28e448998b401a5a6206f874",
+      "model.js": "d69758d5ad25d34e02139643c65b906c6b96c3ed1eb06680aabe3b1cf99f7761"
     }
   }
 ]

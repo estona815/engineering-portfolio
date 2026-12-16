@@ -15,7 +15,7 @@
 
 Shiftleaf에서 이동 시간으로 `15.000000001`분을 입력하자 출발 시각이 `09:24.99999999900001`로 표시됐습니다. 수정 후에는 입력한 값을 보존하고 정수 분 단위로 고치도록 안내합니다. [Playwright 테스트](scripts/shiftleaf_regression.py)가 수정 전후를 비교하고 기존 체크 표시와 자정 전후의 날짜 안내까지 확인합니다.
 
-[**Devpost 검증 사례 9건과 비현금 후원사상 2건**](case-studies/devpost-qa.md) · [9개 앱 자동 검증](case-studies/devpost-qa.md#demo-checks) · [QueueCast 실행](https://estona815.github.io/queuecast/#pilot) · [재현용 소스 ZIP](https://github.com/estona815/queuecast/archive/b4acd26f808244e69a2b58b0df53ee9b26923a60.zip)
+[**Devpost 검증 사례 11건과 비현금 후원사상 2건**](case-studies/devpost-qa.md) · [11개 앱 자동 검증](case-studies/devpost-qa.md#demo-checks) · [QueueCast 실행](https://estona815.github.io/queuecast/#pilot) · [재현용 소스 ZIP](https://github.com/estona815/queuecast/archive/b4acd26f808244e69a2b58b0df53ee9b26923a60.zip)
 
 **[원단 길이 351.94cm가 왜 부족할까?](case-studies/devpost-qa.md#fabric)** 21개 표본을 모두 통과해도 그 사이에서 원단이 부족해집니다. [실행 화면](https://estona815.github.io/motifmargin/)에서 측정 간격이 만든 오차를 확인할 수 있습니다.
 

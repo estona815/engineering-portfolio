@@ -1,4 +1,4 @@
-"""Replay nine pinned Devpost QA cases in an isolated browser. Created with OpenAI Codex."""
+"""Replay eleven pinned Devpost QA cases in an isolated browser. Created with OpenAI Codex."""
 import argparse
 import hashlib
 import json
@@ -76,6 +76,46 @@ def check(page, repo):
         assert "Short by 0.06 cm for full coverage." in text
         page.fill("#available", "352")
         assert "Range covered." in page.inner_text("#repeat-check")
+        page.fill("#available", "340")
+        assert "149.5 cm per panel" in page.inner_text("#repeat-check")
+        page.fill("#height", "149.5")
+        assert "Range covered." in page.inner_text("#repeat-check")
+        page.fill("#height", "149.51")
+        assert "Short by 10.93 cm for full coverage" in page.inner_text("#repeat-check")
+    elif repo == "repeat-window":
+        page.select_option("#clip", "mix")
+        for drift, limit, frames, message in [
+            (False, False, 19184, "42.67 ms early"),
+            (True, False, 19197, "8.00 ms early"),
+            (True, True, 19200, "Original timing kept"),
+        ]:
+            page.set_checked("#drift", drift)
+            page.set_checked("#limit", limit)
+            assert message in page.inner_text("#impact")
+            with page.expect_download() as download:
+                page.click("#save-loop")
+            wav = download.value.path().read_bytes()
+            assert wav[:4] == b"RIFF" and wav[8:12] == b"WAVE"
+            assert int.from_bytes(wav[22:24], "little") == 2
+            assert int.from_bytes(wav[24:28], "little") == 24000
+            assert int.from_bytes(wav[32:34], "little") == 8
+            assert wav[50:54] == b"data"
+            assert int.from_bytes(wav[54:58], "little") == len(wav) - 58 == frames * 8
+    elif repo == "facade-ray":
+        page.click('[data-case="2"]')
+        page.fill("#screenHeight", "3.90")
+        page.click("#walk summary")
+        page.click("#traceFar")
+        assert page.input_value("#distance") == "12"
+        assert page.get_attribute("#outcome", "data-state") == "reaches_eye"
+        page.fill("#angle", "19.29005")
+        assert page.get_attribute("#outcome", "data-state") == "misses_glazing"
+        page.click("#traceFar")
+        page.click("#walkApply")
+        assert page.get_attribute("#outcome", "data-state") == "blocked_outgoing"
+        page.click("#restoreNear")
+        assert page.input_value("#distance") == "8"
+        assert page.input_value("#screenHeight") == "4.60"
     elif repo == "pulse-interval-lab":
         def vote(fired, total):
             assert page.inner_text("#count") == f"{fired} of {total} fire"
@@ -138,7 +178,7 @@ def main():
                         help="Also compare current GitHub Pages files with the pinned bytes")
     args = parser.parse_args()
     cases = json.loads(Path(__file__).with_name("demo_assets.json").read_text(encoding="utf-8"))
-    assert len({case["repo"] for case in cases}) == len(cases) == 9
+    assert len({case["repo"] for case in cases}) == len(cases) == 11
     snapshots = [(case, verified_assets(case)) for case in cases]
     differences = []
     if args.compare_live:

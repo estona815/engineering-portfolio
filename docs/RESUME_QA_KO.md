@@ -35,7 +35,7 @@
 - **수정** · 터치 시작 좌표와 시각을 비교해 16 CSS 픽셀 이내에서 300ms 미만 간격으로 들어온 두 번째 탭을 걸러냈습니다. 이 조건에 해당하는 의도적인 연속 입력도 생략될 수 있습니다.
 - **회귀 검증** · 두 엔진의 320·390·820px 화면에서 출발 시각과 초점 유지, 후속 탭과 키보드 입력을 확인했습니다. Playwright로 터치를 모사했습니다.
 
-Codex가 구현·검증 코드와 문서 작성을 지원했습니다. [수정 전후 비교](../case-studies/devpost-qa.md#touch-replay) · [재현 스크립트](../scripts/touch_replay.py) · [9개 앱 검증 결과](VALIDATION.md#devpost-replay)
+Codex가 구현·검증 코드와 문서 작성을 지원했습니다. [수정 전후 비교](../case-studies/devpost-qa.md#touch-replay) · [재현 스크립트](../scripts/touch_replay.py) · [11개 앱 검증 결과](VALIDATION.md#devpost-replay)
 
 ### Company Workbench | 개인 시제품 | 2026
 

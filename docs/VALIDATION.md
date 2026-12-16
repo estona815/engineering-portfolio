@@ -1,22 +1,24 @@
 # 검증 기록
 
 <a id="devpost-replay"></a>
-## 2026-12-17 · Devpost 출품작 9개 브라우저 검증
+## 2026-12-17 · Devpost 출품작 11개 브라우저 검증
 
-[검증한 스크립트와 파일 목록](https://github.com/estona815/engineering-portfolio/tree/529fe889321f8b1059773df9bc05620cd7543a68/scripts) · [앱별 입력과 기대 결과](../case-studies/devpost-qa.md#demo-checks)
+[검증한 스크립트와 파일 목록](../scripts) · [앱별 입력과 기대 결과](../case-studies/devpost-qa.md#demo-checks)
 
 ```sh
 python3 -B scripts/demo_checks.py --webkit --compare-live
 python3 -B scripts/touch_replay.py
 ```
 
-Playwright의 Chromium 148.0.7778.96과 WebKit 26.4에서 실행했습니다. 공개 배포 파일 18개의 내용은 [고정 버전별 SHA-256 목록](../scripts/demo_assets.json)과 일치했습니다. 동작 검사는 고정한 파일을 브라우저에 제공해 실행했습니다.
+Playwright의 Chromium 148.0.7778.96과 WebKit 26.4에서 실행했습니다. 공개 배포 파일 28개의 내용은 [고정 버전별 SHA-256 목록](../scripts/demo_assets.json)과 일치했습니다. 동작 검사는 고정한 파일을 브라우저에 제공해 실행했습니다.
 
 | 검사 | Chromium | WebKit |
 |---|---|---|
-| 앱별 핵심 동작 | 9개 통과 | 9개 통과 |
+| 앱별 핵심 동작 | 11개 통과 | 11개 통과 |
 | Shiftleaf 수정 전 연속 탭 | 3개 너비 모두 출발 시각 유지 | 3개 너비 모두 두 단계 완료 |
 | Shiftleaf 수정 후 연속 탭 | 3개 너비 모두 출발 시각 유지 | 3개 너비 모두 출발 시각 유지 |
+
+Repeat Window에서 각 설정으로 내려받은 WAV의 채널 수, 샘플레이트, 프레임당 바이트 수와 실제 데이터 길이를 확인했습니다. Facade Ray에서는 표시용 각도로 다시 입력했을 때 광선이 유리를 벗어나는 경우와 원래 정밀도로 복구하는 동작을 확인했습니다.
 
 터치 검사는 같은 좌표에서 시작한 두 입력을 모사했습니다. 실기기 검증과 전체 기능 검사는 범위에 포함하지 않았습니다.
 
