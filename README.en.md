@@ -12,9 +12,13 @@ I study Mechatronics at Korea Polytechnics, Seoul Jeongsu Campus, with graduatio
 
 Entering `15.000000001` minutes in Shiftleaf produced `09:24.99999999900001` on the departure card. The [Playwright regression](scripts/shiftleaf_regression.py) fetches two pinned HTML files, checks their SHA-256 hashes and runs both offline. It checks field focus, recovery without losing progress and a departure on the previous day. [Setup and evidence](case-studies/devpost-qa.md#clock-replay). OpenAI Codex assisted with implementation, tests and documentation. All schedules are fictional.
 
-## Run six browser checks
+## Run nine browser checks
 
-[Replay the six cases](scripts/demo_checks.py) with `python3 -B scripts/demo_checks.py --webkit` after installing Playwright and both browser engines. The script verifies pinned source files before loading them in isolated browser contexts. It checks one interaction per project, including a skipped checklist step, an inconsistent saved report and a gap between feasible cooling rates. [Setup and expected results in Korean](case-studies/devpost-qa.md#demo-checks). OpenAI Codex assisted with the code, checks and documentation.
+[Replay the nine cases](scripts/demo_checks.py) with `python3 -B scripts/demo_checks.py --webkit` after installing Playwright and both browser engines. The script verifies pinned source files before loading them in isolated browser contexts. It checks one interaction per project, including a skipped checklist step, an inconsistent saved report and a gap between feasible cooling rates. [Setup and expected results in Korean](case-studies/devpost-qa.md#demo-checks). OpenAI Codex assisted with the code, checks and documentation.
+
+Try [MotifMargin](https://estona815.github.io/motifmargin/). Set the finished height to 150 cm and use **Edit roll** to enter 351.94 cm. All 21 sampled repeat lengths fit, yet the planner flags a 0.06 cm shortage between samples. [See the calculation](https://github.com/estona815/motifmargin/tree/72a430464039982e38eff651d40495d8bb7ccf79#a-repeat-between-measurements).
+
+Add `--compare-live` to compare the 18 published files with the tested snapshots. A difference may reflect a later release. The browser checks always use the pinned files.
 
 ## Devpost sponsor awards
 

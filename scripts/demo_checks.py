@@ -1,4 +1,4 @@
-"""Replay six pinned Devpost QA cases in an isolated browser. Created with OpenAI Codex."""
+"""Replay nine pinned Devpost QA cases in an isolated browser. Created with OpenAI Codex."""
 import argparse
 import hashlib
 import json
@@ -64,12 +64,49 @@ def check(page, repo):
         assert "Differences: 2" in report
         page.fill("#saved", report.replace("Differences: 2", "Differences: 0"))
         assert "internally inconsistent" in page.inner_text("#compareNote")
+    elif repo == "motifmargin":
+        if not page.is_visible("#height"):
+            page.click("#measure summary")
+        page.fill("#height", "150")
+        page.fill("#repeat", "32")
+        page.click("#check-roll")
+        page.fill("#available", "351.94")
+        text = page.inner_text("#repeat-check")
+        assert "All sampled values fit." in text
+        assert "Short by 0.06 cm for full coverage." in text
+        page.fill("#available", "352")
+        assert "Range covered." in page.inner_text("#repeat-check")
+    elif repo == "pulse-interval-lab":
+        def vote(fired, total):
+            assert page.inner_text("#count") == f"{fired} of {total} fire"
+            assert page.locator("#dots circle").count() == fired
+            assert page.locator("#dots rect").count() == total - fired
+            assert page.inner_text("#area") == "45.07%"
+        vote(9, 15)
+        page.click("#example")
+        vote(4, 10)
+        page.click("#reset")
+        vote(9, 15)
+    elif repo == "cratefair-genhacks-2026":
+        slips = page.inner_text("#boxes")
+        assert "Alder" in slips
+        if not page.is_visible("#goalShare"):
+            page.click("#appeal > summary")
+        page.select_option("#goalShare", "67/100")
+        page.select_option("#offerLang", "es")
+        page.select_option("#offerLevel", "4")
+        page.click("#batch > summary")
+        for count, moves in [(1, 1), (2, 3)]:
+            page.select_option("#acceptCount", str(count))
+            text = page.inner_text("#boxPlan")
+            assert f"Accept {count} · Minimum packed copies to move: {moves}." in text
+        assert "Little Comet" in text and page.inner_text("#boxes") == slips
     else:
         raise ValueError(repo)
 
 
 def run(browser, case, assets):
-    mime = {".html": "text/html", ".css": "text/css", ".js": "text/javascript"}
+    mime = {".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml"}
     errors = []
 
     def serve(route):
@@ -97,10 +134,21 @@ def main():
         raise RuntimeError("Run without -O to keep all checks enabled.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--webkit", action="store_true", help="Also check WebKit")
+    parser.add_argument("--compare-live", action="store_true",
+                        help="Also compare current GitHub Pages files with the pinned bytes")
     args = parser.parse_args()
     cases = json.loads(Path(__file__).with_name("demo_assets.json").read_text(encoding="utf-8"))
-    assert len({case["repo"] for case in cases}) == len(cases) == 6
+    assert len({case["repo"] for case in cases}) == len(cases) == 9
     snapshots = [(case, verified_assets(case)) for case in cases]
+    differences = []
+    if args.compare_live:
+        for case, assets in snapshots:
+            for name, pinned in assets.items():
+                url = f"https://estona815.github.io/{case['repo']}/{name}"
+                with urlopen(url, timeout=30) as response:
+                    if response.read(len(pinned) + 1) != pinned:
+                        differences.append(url)
+        print(sum(len(files) for _, files in snapshots), "live files compared")
     with sync_playwright() as pw:
         for engine in ([pw.chromium, pw.webkit] if args.webkit else [pw.chromium]):
             browser = engine.launch(executable_path=os.getenv("PLAYWRIGHT_WEBKIT_PATH") if engine == pw.webkit else None)
@@ -109,6 +157,8 @@ def main():
                     run(browser, case, assets)
             finally:
                 browser.close()
+    if differences:
+        raise SystemExit("Live files differ from pinned versions:\n" + "\n".join(differences))
 
 
 if __name__ == "__main__":

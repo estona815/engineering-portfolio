@@ -2,7 +2,7 @@
 
 [포트폴리오 홈](../README.md) · [전체 프로젝트](../docs/PROJECT_INDEX.md) · 2026년 12월 17일 기준
 
-**같은 강의실을 두 번 확인하게 되는 오류부터, 실험 조건 하나로 설계 순위가 바뀌는 경우까지.** 아래 여섯 예시는 설치나 로그인 없이 브라우저에서 재현할 수 있습니다. 수상 내역은 별도로 표시했습니다.
+**같은 강의실을 두 번 확인하게 되는 오류부터, 실험 조건 하나로 설계 순위가 바뀌는 경우까지.** 아래 아홉 예시는 설치나 로그인 없이 브라우저에서 재현할 수 있습니다. 수상 내역은 별도로 표시했습니다.
 
 ## 후원사상 2건
 
@@ -14,7 +14,7 @@
 두 상 모두 서비스 크레딧을 제공하는 비현금 후원사상입니다. 지급 여부는 확인되지 않았습니다.
 
 <a id="demo-checks"></a>
-## 여섯 사례를 한 번에 확인하기
+## 아홉 사례를 한 번에 확인하기
 
 | 앱 | 재현할 동작 | 기대 결과 |
 |---|---|---|
@@ -24,14 +24,19 @@
 | [PairProbe](https://estona815.github.io/pairprobe-constructed-2026/cards.html#fixed) | 3번 답을 0.07에서 0.7로 수정 | 자릿값 풀이의 3번 불일치 안내가 사라짐 |
 | [DecayBench](https://estona815.github.io/decaybench/gap.html) | 15분에 유지율 73.53%, 73.55%, 73.58% 비교 | 가운데 값만 불가능 |
 | [PinMirror](https://estona815.github.io/pinmirror/) | 비교 기록에서 불일치 개수만 변경 | 저장된 행과 맞지 않는다는 경고 |
+| [MotifMargin](https://estona815.github.io/motifmargin/) | 높이 150cm, 원단 길이 351.94cm 입력 | 표본은 모두 통과하지만 전체 구간에서 0.06cm 부족 |
+| [Pulse Interval Lab](https://estona815.github.io/pulse-interval-lab/area.html) | 첫 격자를 5µs 이동 | 조건을 만족하는 점의 비율이 60%에서 40%로 변해도 면적 비율은 45.07% 유지 |
+| [CrateFair](https://estona815.github.io/cratefair-genhacks-2026/packing.html) | 67%, es, 수준 4에서 기부 수량을 1권에서 2권으로 변경 | 최소 이동 1권에서 3권으로 증가, 포장 명세 유지 |
 
-[실행 스크립트](../scripts/demo_checks.py)는 [고정 버전 목록](../scripts/demo_assets.json)에 지정한 공개 파일 10개를 GitHub에서 받고 SHA-256을 대조합니다. 브라우저는 검증된 파일을 메모리에서 읽습니다. 버전이나 내용이 바뀌어 검증에 실패하면 실행을 중단합니다. 위 링크는 이후 갱신될 수 있습니다.
+[실행 스크립트](../scripts/demo_checks.py)는 [고정 버전 목록](../scripts/demo_assets.json)에 지정한 공개 파일 18개를 GitHub에서 받고 SHA-256을 대조합니다. 브라우저는 검증된 파일을 메모리에서 읽습니다. 버전이나 내용이 바뀌어 검증에 실패하면 실행을 중단합니다. 위 링크는 이후 갱신될 수 있습니다.
 
 ```sh
 python3 -m pip install playwright==1.60.0
 python3 -m playwright install chromium webkit
 python3 -B scripts/demo_checks.py --webkit
 ```
+
+현재 배포 파일까지 대조하려면 마지막 명령에 `--compare-live`를 추가합니다. 내용이 달라진 파일이 있으면 주소를 출력하고 실패로 종료합니다. 이때도 동작 검사는 고정 버전으로 실행합니다.
 
 Chromium만 설치했다면 마지막 명령에서 `--webkit`을 빼면 됩니다. 각 사례의 핵심 동작 한 가지씩을 확인합니다. 실제 사용자 효과와 수상 여부는 이 검사로 판단할 수 없습니다.
 
@@ -156,6 +161,33 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 이 검사는 가상 도면의 라벨과 요약 수치가 일치하는지만 확인합니다. 작성자의 관찰 방향이나 파일의 진위는 판정할 수 없습니다.
 
+<a id="fabric"></a>
+## 7. MotifMargin · 표본 사이에서 원단이 부족해지는 경우
+
+[실행](https://estona815.github.io/motifmargin/) · [계산식과 재현 코드](https://github.com/estona815/motifmargin/tree/72a430464039982e38eff651d40495d8bb7ccf79#a-repeat-between-measurements) · [출품 설명](https://devpost.com/software/motifmargin)
+
+1. **Measurements**에서 완성 높이를 150cm로 설정합니다. 위아래 여유는 각각 5cm, 무늬 반복 길이는 32cm로 둡니다.
+2. **Edit roll**을 눌러 351.94cm를 입력합니다. 31.90~32.10cm에서 0.01cm 간격으로 고른 21개 값은 전부 통과하지만 전체 구간을 고려하면 0.06cm가 부족합니다.
+3. 원단 길이를 352cm로 바꾸면 **Range covered**로 바뀝니다.
+
+왜 그럴까요? 두 입력 눈금 사이인 31.995cm를 가정하면 무늬 다섯 번은 159.975cm로 첫 장의 길이 160cm에 못 미칩니다. 여섯 번 뒤에 두 번째 장을 놓으면 총 351.97cm가 필요합니다. 이 계산은 무늬 간격이 한 롤 안에서 일정하다고 가정합니다.
+
+## 8. Pulse Interval Lab · 표본의 시작점에 따라 바뀌는 다수결
+
+[실행](https://estona815.github.io/pulse-interval-lab/area.html) · [검증한 코드](https://github.com/estona815/pulse-interval-lab/blob/48488fad8278b3861f66b3ac164d413b84eb36fc/area.html) · [출품 설명](https://devpost.com/software/pulse-interval-lab)
+
+**Try +5 µs**를 눌러 첫 번째 시간 격자의 시작점만 옮깁니다. 모형의 임계값을 충족하는 점은 15개 중 9개에서 10개 중 4개로 바뀝니다. 측정값 표시와 조건을 만족하는 영역의 면적 비율은 그대로입니다. **Reset**을 누르면 처음의 9개 점이 다시 표시됩니다.
+
+테스트는 요약 숫자와 그림의 원·사각형 개수를 따로 셉니다. 45.07%는 가능한 시간쌍에 같은 면적 가중치를 적용한 값입니다. 실제 신경 활동을 측정한 확률로 사용할 수 없습니다.
+
+## 9. CrateFair · 책을 한 권 더 받을 때 필요한 재배치
+
+[실행](https://estona815.github.io/cratefair-genhacks-2026/packing.html) · [검증한 코드](https://github.com/estona815/cratefair-genhacks-2026/tree/0c4b994350e024498833d4a3d619e4956c3f0f4f) · [출품 설명](https://devpost.com/software/cratefair)
+
+**What should we ask donors for?**에서 목표를 67%, 언어를 es, 수준을 4로 설정합니다. **How many of this kind could help?**를 열어 **Copies to accept**를 1에서 2로 바꿉니다.
+
+한 권을 받으면 기존 책 한 권만 옮기면 됩니다. 두 권을 받으면 Willow에서 Alder로 두 권을 보내고 Alder에서 Birch로 한 권을 옮겨야 합니다. 자동 검사는 최소 이동 수가 1에서 3으로 바뀌는지, 미리보기가 기존 포장 명세를 그대로 유지하는지 확인합니다. 합성 예시이며 실제 작업 시간이나 이동 거리는 측정하지 않았습니다.
+
 ---
 
-**제작과 검증** · 위 여섯 사례는 출품 후 검증한 버전을 기준으로 작성했습니다. Codex가 코드와 검증 스크립트, 설명을 생성했습니다. 실행 사이트는 이후 갱신될 수 있어 각 항목에 검증 당시의 커밋을 연결했습니다.
+**제작과 검증** · 위 아홉 사례는 출품 후 검증한 버전을 기준으로 작성했습니다. Codex가 코드와 검증 스크립트, 설명을 생성했습니다. 실행 사이트는 이후 갱신될 수 있어 각 항목에 검증 당시의 커밋을 연결했습니다.

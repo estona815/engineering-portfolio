@@ -9,10 +9,10 @@
   },
   {
     "repo": "shiftleaf",
-    "commit": "6265e05b525886252f2c6f7f028fbb09ad2fb58c",
+    "commit": "3186c37ecd53704fe41021b1f63b622af7ef64e2",
     "entry": "index.html",
     "files": {
-      "index.html": "1a71ce0396f86d83988dee50c6453c9dc0a3a8d7c272d010087768a2850f3a4a"
+      "index.html": "74d145a10dc929ffa16d772925e8466abbaddfe9324ea4682e849faeaaaf2859"
     }
   },
   {
@@ -49,6 +49,35 @@
       "style.css": "fb3e4a8c5d35a62aa047e1479ba61d63c77b8c959231221175624ef3128b3dbe",
       "map.js": "2d83a8da005b82d82666e05d5381782ee626a4db02196dff5707531d03ace59f",
       "lab.js": "f33f926d3d183f22ce6696110b4f1aed083ee0a9afdb0f1ad50eabf0d3bd7366"
+    }
+  },
+  {
+    "repo": "motifmargin",
+    "commit": "72a430464039982e38eff651d40495d8bb7ccf79",
+    "entry": "index.html",
+    "files": {
+      "index.html": "7dc972ad9834b80350488786a2533d4e9059ff2cfda22e80e4b56c3120427631",
+      "style.css": "d345e5943765794937258c0068566a66a2a7b76e56244cd69a90f00c3f4ecfae",
+      "mark.svg": "46819ab3c1f0c8589d9fcc285797d225b9746a0e2a63441ca82b963b9f16f56b",
+      "cut-math.js": "9bb7ff2ef557bb1bb62e96269c609a9c2496ef64ec718eb9859c3c78dc464cec",
+      "fabric.js": "3aa538582b454e9ee69868fde0883d995fe1d35954943178e77392c85dd832e7",
+      "app.js": "e4215ee23ee5e8859d0963013fc7a032fb3144a0c51ea8c1ec33c3cc96a722d4"
+    }
+  },
+  {
+    "repo": "pulse-interval-lab",
+    "commit": "48488fad8278b3861f66b3ac164d413b84eb36fc",
+    "entry": "area.html",
+    "files": {
+      "area.html": "89ac30f6ebc655aa6fa444fe7925029ecf41376b865ad4c1d26e646df9e710e5"
+    }
+  },
+  {
+    "repo": "cratefair-genhacks-2026",
+    "commit": "0c4b994350e024498833d4a3d619e4956c3f0f4f",
+    "entry": "packing.html",
+    "files": {
+      "packing.html": "b3f772bd67186b438b46a7c1927b9a6f312232126066e47216ab9f43b02b24e6"
     }
   }
 ]
