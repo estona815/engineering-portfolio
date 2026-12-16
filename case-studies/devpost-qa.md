@@ -185,11 +185,13 @@ For WebKit, also run `python3 -m playwright install webkit` and append `--webkit
 
 ## 9. CrateFair · 책을 한 권 더 받을 때 필요한 재배치
 
-[실행](https://estona815.github.io/cratefair-genhacks-2026/packing.html) · [검증한 코드](https://github.com/estona815/cratefair-genhacks-2026/tree/0c4b994350e024498833d4a3d619e4956c3f0f4f) · [출품 설명](https://devpost.com/software/cratefair)
+[실행](https://estona815.github.io/cratefair-genhacks-2026/packing.html) · [검증한 코드](https://github.com/estona815/cratefair-genhacks-2026/tree/6a3df271c084919017b7984daf7cb676112a0c17) · [출품 설명](https://devpost.com/software/cratefair)
 
 **What should we ask donors for?**에서 목표를 67%, 언어를 es, 수준을 4로 설정합니다. **How many of this kind could help?**를 열어 **Copies to accept**를 1에서 2로 바꿉니다.
 
 한 권을 받으면 기존 책 한 권만 옮기면 됩니다. 두 권을 받으면 Willow에서 Alder로 두 권을 보내고 Alder에서 Birch로 한 권을 옮겨야 합니다. 자동 검사는 최소 이동 수가 1에서 3으로 바뀌는지, 미리보기가 기존 포장 명세를 그대로 유지하는지 확인합니다. 합성 예시이며 실제 작업 시간이나 이동 거리는 측정하지 않았습니다.
+
+**같은 이동 비용에서 누가 더 받는가** · 목표를 90%, 언어를 en, 수준을 1로 바꾸고 두 권을 선택합니다. 이전에는 두 권 모두 Alder로 갔습니다. 이제 Alder가 3/5에서 4/5가 되면 남은 한 권은 2/3인 Birch로 갑니다. 두 경우 모두 기존 책 이동은 0권입니다. [독립 비교 코드](https://github.com/estona815/cratefair-genhacks-2026/blob/6a3df271c084919017b7984daf7cb676112a0c17/equal_moves.py)는 최소 이동 조건을 만족하는 교실별 배분 수량을 열거해 결과를 대조합니다.
 
 ## 10. Repeat Window · 화면의 시간 차이가 저장된 파일에도 남는가
 

@@ -141,6 +141,13 @@ def check(page, repo):
             text = page.inner_text("#boxPlan")
             assert f"Accept {count} · Minimum packed copies to move: {moves}." in text
         assert "Little Comet" in text and page.inner_text("#boxes") == slips
+        page.select_option("#goalShare", "9/10")
+        page.select_option("#offerLang", "en")
+        page.select_option("#offerLevel", "1")
+        page.select_option("#acceptCount", "2")
+        text = page.inner_text("#boxPlan")
+        assert "move: 0." in text and "Alder · 3 → 4 of 5" in text
+        assert "Birch · 2 → 3 of 3" in text and page.inner_text("#boxes") == slips
     else:
         raise ValueError(repo)
 
