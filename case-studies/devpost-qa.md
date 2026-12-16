@@ -30,7 +30,7 @@
 | [Repeat Window](https://estona815.github.io/repeat-window/) | Pulse + Pad에서 누적 시간 제한을 켜고 WAV 저장 | 64회 반복 오차가 42.67ms에서 8ms로 감소하고 19,197프레임 저장 |
 | [Facade Ray](https://estona815.github.io/facade-ray/) | 차광막을 3.90m로 설정하고 먼 지점의 경계 광선을 재현 | 반올림한 각도와 원래 각도의 판정 차이 확인 |
 
-[실행 스크립트](../scripts/demo_checks.py)는 [고정 버전 목록](../scripts/demo_assets.json)에 지정한 공개 파일 28개를 GitHub에서 받고 SHA-256을 대조합니다. 브라우저는 검증된 파일을 메모리에서 읽습니다. 버전이나 내용이 바뀌어 검증에 실패하면 실행을 중단합니다. 위 링크는 이후 갱신될 수 있습니다.
+[실행 스크립트](../scripts/demo_checks.py)는 [고정 버전 목록](../scripts/demo_assets.json)에 지정한 공개 파일 34개를 GitHub에서 받고 SHA-256을 대조합니다. 브라우저는 검증된 파일을 메모리에서 읽습니다. 버전이나 내용이 바뀌어 검증에 실패하면 실행을 중단합니다. 위 링크는 이후 갱신될 수 있습니다.
 
 ```sh
 python3 -m pip install playwright==1.60.0
@@ -40,7 +40,20 @@ python3 -B scripts/demo_checks.py --webkit
 
 현재 배포 파일까지 대조하려면 마지막 명령에 `--compare-live`를 추가합니다. 내용이 달라진 파일이 있으면 주소를 출력하고 실패로 종료합니다. 이때도 동작 검사는 고정 버전으로 실행합니다.
 
-Chromium만 설치했다면 마지막 명령에서 `--webkit`을 빼면 됩니다. 각 사례의 핵심 동작 한 가지씩을 확인합니다. 실제 사용자 효과와 수상 여부는 이 검사로 판단할 수 없습니다.
+Chromium만 설치했다면 마지막 명령에서 `--webkit`을 빼면 됩니다. 기존 11개 사례와 아래 5개 추가 동작을 검사합니다. 실제 사용자 효과와 수상 여부는 이 검사로 판단할 수 없습니다.
+
+<a id="extensions"></a>
+## 추가 데모 5개
+
+| 실행 화면 | 해 볼 일 | 확인할 결과 |
+|---|---|---|
+| [InkBridge](https://estona815.github.io/inkbridge/current.html) | Scratch 65 + 66 선택 | 전류 유지율이 A 47.2%에서 100%, B 99.2%에서 48.7%로 바뀌어 순위 역전 |
+| [DecayBench](https://estona815.github.io/decaybench/continuous.html) | Try 20 선택 | 온도를 연속값으로 두면 유지율 범위의 폭이 16분의 8.987%p에서 20분의 8.836%p로 감소 |
+| [PinMirror](https://estona815.github.io/pinmirror/missing.html) | 추천 위치 B2에서 6 → 6 선택 | 다른 라벨이 비어 있어도 개수를 확정할 수 있다는 안내 표시 |
+| [MotifMargin](https://estona815.github.io/motifmargin/placement.html) | 첫 무늬 위치를 14cm에서 8.76cm로 조정 | 재단 끝이 346.76cm에서 320.00cm로 이동해 340cm 원단에 들어옴 |
+| [Repeat Window](https://estona815.github.io/repeat-window/listen.html) | 제한 모드에서 Start listening → A → Stop | 재생 기록 초기화 후 X 응답 버튼 두 개가 모두 잠김 |
+
+InkBridge는 고정 전압과 동일한 연결 저항을 가정합니다. 냉각과 재단 수치는 예시 입력으로 계산했습니다. Repeat Window는 재생 제어와 샘플 수만 검사하며 청취자의 구별 능력은 측정하지 않았습니다.
 
 ## 1. Shiftleaf · 공백 하나로 완료한 단계가 사라지는 문제
 

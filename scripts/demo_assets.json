@@ -25,35 +25,42 @@
   },
   {
     "repo": "inkbridge",
-    "commit": "46bfd30d1bcbc2c837144c9bcc16f85b1b221160",
+    "commit": "83e976bd9c50cef1fb9c8cc19989f5cbb0faf109",
     "entry": "compare.html#uncertain",
     "files": {
       "compare.html": "d4895ec94ca642030f836de5493f0fd4c41e1cea88ba9d9ac4c8480d154f7a9f",
-      "flow.js": "f8181561214034c1c88f817354b0b87247f73518c94fd0c3834d5ab1211e1b63"
-    }
+      "flow.js": "f8181561214034c1c88f817354b0b87247f73518c94fd0c3834d5ab1211e1b63",
+      "current.html": "8263c15c07e3f164efb0b42cfb8efce87505dc6279dc4b1f2a7902f401e3796d"
+    },
+    "extension": "current.html"
   },
   {
     "repo": "decaybench",
-    "commit": "bef78c19219a8d7ba636b9083918114b7337b1cd",
+    "commit": "136c478dd1f9652aee6d9743c387a8ca3fe199af",
     "entry": "gap.html",
     "files": {
-      "gap.html": "bfccb14d4723de953cb5de8600202774b6faafbd4bfca20664de540dad327917"
-    }
+      "gap.html": "bfccb14d4723de953cb5de8600202774b6faafbd4bfca20664de540dad327917",
+      "continuous.html": "ffdbb0146d1c523dbf3bd9ae713f93bfde50f687dcfd683cf2069bf9c451c33a"
+    },
+    "extension": "continuous.html"
   },
   {
     "repo": "pinmirror",
-    "commit": "ecd89b6bb5fc62552063fadba567f68d79379e42",
+    "commit": "ffdb5cabf944b790521952cce28f1495fd664896",
     "entry": "index.html",
     "files": {
       "index.html": "e78227db5695c60af984bc32a133f5bf82d315bc821b7dd0385623293c464656",
       "style.css": "fb3e4a8c5d35a62aa047e1479ba61d63c77b8c959231221175624ef3128b3dbe",
       "map.js": "2d83a8da005b82d82666e05d5381782ee626a4db02196dff5707531d03ace59f",
-      "lab.js": "f33f926d3d183f22ce6696110b4f1aed083ee0a9afdb0f1ad50eabf0d3bd7366"
-    }
+      "lab.js": "f33f926d3d183f22ce6696110b4f1aed083ee0a9afdb0f1ad50eabf0d3bd7366",
+      "missing.html": "0cadcea8545786be54bbe9cd39a9f4da5df6698308207c3f8ea9dd9bd6a9e3a4",
+      "missing.js": "2eb536cf1a1bbc707181cba68fb5987a3885a79a5e60f6d04763f3c3d2f8fc82"
+    },
+    "extension": "missing.html"
   },
   {
     "repo": "motifmargin",
-    "commit": "97cd7ff488146e7947098bdbd6fd354e04a8ce17",
+    "commit": "c8ead90d2d30a908bd1632e084fae7594ef46dc3",
     "entry": "index.html",
     "files": {
       "index.html": "7dc972ad9834b80350488786a2533d4e9059ff2cfda22e80e4b56c3120427631",
@@ -61,8 +68,10 @@
       "mark.svg": "46819ab3c1f0c8589d9fcc285797d225b9746a0e2a63441ca82b963b9f16f56b",
       "cut-math.js": "9bb7ff2ef557bb1bb62e96269c609a9c2496ef64ec718eb9859c3c78dc464cec",
       "fabric.js": "3aa538582b454e9ee69868fde0883d995fe1d35954943178e77392c85dd832e7",
-      "app.js": "0825d68ceea5f1b177bd8333b098f65e02efac08e3a3b46571077db22ba76180"
-    }
+      "app.js": "0825d68ceea5f1b177bd8333b098f65e02efac08e3a3b46571077db22ba76180",
+      "placement.html": "d100af6ec515a2002ef8f54574f24eb48f46305c4965ff781f415d34427b8358"
+    },
+    "extension": "placement.html"
   },
   {
     "repo": "pulse-interval-lab",
@@ -83,15 +92,17 @@
   {
     "repo": "repeat-window",
     "entry": "index.html",
-    "commit": "c4a128003e3308993e5d69be83d880b617d7851b",
+    "commit": "f2836f498c9ff96a9f2fa9ecfe5dd068794ade09",
     "files": {
       "index.html": "10942fabdd8420d2ec91cf559370bdd1f1437093dbcbfb7ec8452ce22e55f619",
       "styles.css": "627418e8754235a646c61d04b797e0d19bff58806c8cf4b1228eb15cf28ed165",
       "fixtures.js": "d662e5d72b7863edb131637c84845b7c444a96551f7601bbafb6de57ec81493a",
       "seam.js": "ebd19c3c5da7a1af9570cd05a01696787aebdbb2c9a2d6b1387433a59e34fecc",
       "wav.js": "63a2dd5b5ad1c5e9454245ad95c180d1dbea97d5bffbcea37aab36e6ef316c83",
-      "app.js": "99586128490fd661aa8ea26ba09187a0f23e9ea0f9bf8b8c519927fbbced427d"
-    }
+      "app.js": "99586128490fd661aa8ea26ba09187a0f23e9ea0f9bf8b8c519927fbbced427d",
+      "listen.html": "7c37cbdcbd31939b75ffa87ffe04fcbdd921dd51f328e0d3f1276829bac1a55e"
+    },
+    "extension": "listen.html"
   },
   {
     "repo": "facade-ray",

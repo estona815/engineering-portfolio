@@ -13,13 +13,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 6852,
-      "sha256": "af24be98590ea92a2b8e8c454eac2d6efa88f650a9a41643f62a2dafcc1dd8be"
+      "bytes": 7319,
+      "sha256": "8339113c034b2d04dfee1e7beaa98f0168e1bfecb475c0307699ca3db4cf3509"
     },
     {
       "path": "README.md",
-      "bytes": 10137,
-      "sha256": "f05fb0399678725052287d3060ca2a9274ee1f298d0b74a092d8891434f13f95"
+      "bytes": 10406,
+      "sha256": "45e04f19594a5383fd9369f6b9e299d8843036445c2d50eac89d224de6d19168"
     },
     {
       "path": "case-studies/CANONLOOP.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 22442,
-      "sha256": "da13be7ddec7d5407aac931abaec944a38481e8ea20d49a2f4de29309f25558d"
+      "bytes": 23803,
+      "sha256": "0b538fbe0a847cbf6338cf20047f063a92aa92b4e16ab24cd5d8fafeef1d5cb5"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -233,13 +233,13 @@
     },
     {
       "path": "scripts/demo_assets.json",
-      "bytes": 4033,
-      "sha256": "ef4e391cffb5e81b05b3f69dbfd4092113ab69c9d23689d53eb756d8c4498f1b"
+      "bytes": 4744,
+      "sha256": "77f1d8c9b32a63b2be3b0c28fcbd298f969afdb3dfe2a6f2c542930fd2ccdef7"
     },
     {
       "path": "scripts/demo_checks.py",
-      "bytes": 9689,
-      "sha256": "26eb3d1e88f6df49806d3b2b15788c20556fd680f251f551ca266f610a63ec6f"
+      "bytes": 11096,
+      "sha256": "f337f821328a5124abe0eaa8aea6d3a56502271173f72680dcfde746617b5104"
     },
     {
       "path": "scripts/labquiet_replay.py",

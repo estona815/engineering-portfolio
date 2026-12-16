@@ -152,6 +152,38 @@ def check(page, repo):
         raise ValueError(repo)
 
 
+def check_extension(page, repo):
+    if repo == "inkbridge":
+        assert page.locator(".big").all_inner_texts() == ["47.2%", "99.2%"]
+        page.click("#right")
+        assert page.locator(".big").all_inner_texts() == ["100.0%", "48.7%"]
+    elif repo == "decaybench":
+        assert page.inner_text("#width") == "8.987 pp"
+        page.click('[data-t="20"]')
+        assert page.inner_text("#width") == "8.836 pp"
+    elif repo == "pinmirror":
+        assert page.inner_text(".best") == "B2 · 2"
+        page.get_by_text("6 → 6", exact=True).click()
+        assert "count is fixed" in page.inner_text("#status")
+        assert page.input_value("#B2") == "6"
+    elif repo == "motifmargin":
+        assert "346.76" in page.inner_text("#end")
+        page.click("#fix")
+        assert page.input_value("#depth") == "876"
+        assert "320.00" in page.inner_text("#end")
+    elif repo == "repeat-window":
+        page.check("[value=limited]")
+        page.click("#begin")
+        page.evaluate("gain.gain.value = 0")
+        assert page.evaluate("lengths[1]") == 19197
+        page.click("#a")
+        page.click("#stop")
+        assert page.is_disabled("#xa") and page.is_disabled("#xb")
+        assert page.evaluate("heard.size === 0")
+    else:
+        raise ValueError(repo)
+
+
 def run(browser, case, assets):
     mime = {".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml"}
     errors = []
@@ -172,6 +204,9 @@ def run(browser, case, assets):
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(ORIGIN + case["entry"])
     check(page, case["repo"])
+    if "extension" in case:
+        page.goto(ORIGIN + case["extension"])
+        check_extension(page, case["repo"])
     assert not errors, errors
     print(browser.browser_type.name, case["repo"], "PASS")
 
