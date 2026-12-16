@@ -24,7 +24,7 @@ Add `--compare-live` to compare the 18 published files with the tested snapshots
 
 ### Try a design reversal
 
-Open [InkBridge](https://estona815.github.io/inkbridge/current.html) and select **Scratch 65 + 66**. The first layout goes from retaining 47.2% of its current to 100%, while the second drops from 99.2% to 48.7%. The model uses a fixed voltage and equal edge resistances. [Five additional checks](case-studies/devpost-qa.md#extensions) cover this reversal, cooling uncertainty, missing labels, fabric placement and audio test controls.
+Open [InkBridge](https://estona815.github.io/inkbridge/current.html) and select **Scratch 65 + 66**. Layout B (52, 53, 55) goes from retaining 47.2% of its current to 100%, while the alternative (52, 53, 66) drops from 99.2% to 48.7%. The model uses a fixed voltage and equal edge resistances. [Five additional checks](case-studies/devpost-qa.md#extensions) cover this reversal, cooling uncertainty, missing labels, fabric placement and audio test controls.
 
 ## Devpost sponsor awards
 

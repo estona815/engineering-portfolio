@@ -154,9 +154,15 @@ def check(page, repo):
 
 def check_extension(page, repo):
     if repo == "inkbridge":
-        assert page.locator(".big").all_inner_texts() == ["47.2%", "99.2%"]
-        page.click("#right")
-        assert page.locator(".big").all_inner_texts() == ["100.0%", "48.7%"]
+        for button, retained in [("#left", ["47.2%", "99.2%"]), ("#right", ["100.0%", "48.7%"])]:
+            if button == "#right":
+                page.click(button)
+            assert page.get_attribute(button, "aria-pressed") == "true"
+            cards = page.locator("article").filter(has=page.locator(".big"))
+            assert cards.count() == 2
+            for i, label in enumerate(["B · 52, 53, 55", "Alternative · 52, 53, 66"]):
+                assert cards.nth(i).locator("h2").inner_text() == label
+                assert cards.nth(i).locator(".big").inner_text() == retained[i]
     elif repo == "decaybench":
         assert page.inner_text("#width") == "8.987 pp"
         page.click('[data-t="20"]')

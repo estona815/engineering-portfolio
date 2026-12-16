@@ -13,8 +13,8 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 7319,
-      "sha256": "8339113c034b2d04dfee1e7beaa98f0168e1bfecb475c0307699ca3db4cf3509"
+      "bytes": 7342,
+      "sha256": "518627d39cabfb99a163da65432e2a90407118d8ba0dff6bf1dd290ff9645583"
     },
     {
       "path": "README.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 23803,
-      "sha256": "0b538fbe0a847cbf6338cf20047f063a92aa92b4e16ab24cd5d8fafeef1d5cb5"
+      "bytes": 23846,
+      "sha256": "b8b629291c4925b0c1de6169c1f916520113556ceab0c62501974942a5aaa2d8"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -238,8 +238,8 @@
     },
     {
       "path": "scripts/demo_checks.py",
-      "bytes": 11096,
-      "sha256": "f337f821328a5124abe0eaa8aea6d3a56502271173f72680dcfde746617b5104"
+      "bytes": 11510,
+      "sha256": "cf79ae0b9219cb3a00bfc641ffac7e864230c6480a2e2bbd3e29e488d35a369a"
     },
     {
       "path": "scripts/labquiet_replay.py",

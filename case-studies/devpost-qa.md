@@ -47,7 +47,7 @@ Chromium만 설치했다면 마지막 명령에서 `--webkit`을 빼면 됩니�
 
 | 실행 화면 | 해 볼 일 | 확인할 결과 |
 |---|---|---|
-| [InkBridge](https://estona815.github.io/inkbridge/current.html) | Scratch 65 + 66 선택 | 전류 유지율이 A 47.2%에서 100%, B 99.2%에서 48.7%로 바뀌어 순위 역전 |
+| [InkBridge](https://estona815.github.io/inkbridge/current.html) | Scratch 65 + 66 선택 | B(52, 53, 55)의 전류 유지율은 47.2%에서 100%로 오르고 대안(Alternative, 52, 53, 66)은 99.2%에서 48.7%로 하락 |
 | [DecayBench](https://estona815.github.io/decaybench/continuous.html) | Try 20 선택 | 온도를 연속값으로 두면 유지율 범위의 폭이 16분의 8.987%p에서 20분의 8.836%p로 감소 |
 | [PinMirror](https://estona815.github.io/pinmirror/missing.html) | 추천 위치 B2에서 6 → 6 선택 | 다른 라벨이 비어 있어도 개수를 확정할 수 있다는 안내 표시 |
 | [MotifMargin](https://estona815.github.io/motifmargin/placement.html) | 첫 무늬 위치를 14cm에서 8.76cm로 조정 | 재단 끝이 346.76cm에서 320.00cm로 이동해 340cm 원단에 들어옴 |
