@@ -15,6 +15,8 @@
 
 Shiftleaf에서 이동 시간으로 `15.000000001`분을 입력하자 출발 시각이 `09:24.99999999900001`로 표시됐습니다. 수정 후에는 입력한 값을 보존하고 정수 분 단위로 고치도록 안내합니다. [Playwright 테스트](scripts/shiftleaf_regression.py)가 수정 전후를 비교하고 기존 체크 표시와 자정 전후의 날짜 안내까지 확인합니다.
 
+[**SlipSort · 예약일 변경과 출입구 변경 구분하기**](case-studies/slipsort.md) · 수상 후 합성 안내문 72장으로 비교한 Swift 판정 코드와 남은 오류 3건
+
 [**Devpost 검증 사례 11건과 비현금 후원사상 2건**](case-studies/devpost-qa.md) · [11개 앱 자동 검증](case-studies/devpost-qa.md#demo-checks) · [QueueCast 실행](https://estona815.github.io/queuecast/#pilot) · [재현용 소스 ZIP](https://github.com/estona815/queuecast/archive/b4acd26f808244e69a2b58b0df53ee9b26923a60.zip)
 
 **[한 번의 조작으로 결과가 바뀌는 데모 5개](case-studies/devpost-qa.md#extensions)** · [InkBridge](https://estona815.github.io/inkbridge/current.html)에서 Scratch 65 + 66을 누르면 같은 두 설계의 전류 유지율 순위가 뒤집힙니다.

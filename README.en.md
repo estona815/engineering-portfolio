@@ -33,6 +33,8 @@ Open [InkBridge](https://estona815.github.io/inkbridge/current.html) and select 
 
 Both awards offer service credits. Receipt is unconfirmed. [Award galleries and QA examples in Korean](case-studies/devpost-qa.md)
 
+[Replay the SlipSort follow-up in Swift](case-studies/slipsort.md) with `swift scripts/slipsort.swift`. The script checks three decisions per synthetic text against [72 captured cases](evidence/slipsort.csv). Three false holds remain. All versions postdate judging.
+
 ## Featured recognition · Jeonju Mayor's Award
 
 **최우수상 (Jeonju Mayor's Award)** in Jeonju City's **2026 Population Innovation Project Citizen Policy Proposal Competition**.

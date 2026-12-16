@@ -13,13 +13,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 7342,
-      "sha256": "518627d39cabfb99a163da65432e2a90407118d8ba0dff6bf1dd290ff9645583"
+      "bytes": 7609,
+      "sha256": "869039fdb58bc54646e20b176e1092de435276184cd3866f49160e1285f012c5"
     },
     {
       "path": "README.md",
-      "bytes": 10406,
-      "sha256": "45e04f19594a5383fd9369f6b9e299d8843036445c2d50eac89d224de6d19168"
+      "bytes": 10596,
+      "sha256": "9b68c1f7294ad7eb5ef5a3391c1a343f94c07459b119044488b6b871b34cfe03"
     },
     {
       "path": "case-studies/CANONLOOP.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 25736,
-      "sha256": "127adb086834c209022f024237c61c2b34cab814c33bb5e441d994e8b4640c6b"
+      "bytes": 25890,
+      "sha256": "b1806c2ff55e77776ef687ca53d62c9919c8838e0a0c87db3cc9e25ffd165037"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -75,6 +75,11 @@
       "path": "case-studies/q-flow-quantum-manufacturing-reframe.md",
       "bytes": 1342,
       "sha256": "e00a2d35b1df2d07d702dfc669f308f78c688bb5dd39560cf080d22ab8cb831f"
+    },
+    {
+      "path": "case-studies/slipsort.md",
+      "bytes": 3377,
+      "sha256": "bb8c706543613bcdc5523fa83316a70b6be7b3913aeb679e0c7711a62e34c2b8"
     },
     {
       "path": "case-studies/soundmark-edge.md",
@@ -177,6 +182,11 @@
       "sha256": "ca2548ac37fda37cdc7c6f063b290cd888d74b57ee266a1d12116220c4064d37"
     },
     {
+      "path": "evidence/slipsort.csv",
+      "bytes": 2691,
+      "sha256": "f4cfd85336a79a381a31aea16ab57bb9ba1cb077f51122d2dcf2774d35790e6d"
+    },
+    {
       "path": "evidence/validation-20261103/glyphcheck-frontend-regression.log",
       "bytes": 1228,
       "sha256": "7cdd15e20ad719c556a9106be0718517febc77033f4d23a6ef2b65231b1c9649"
@@ -255,6 +265,11 @@
       "path": "scripts/shiftleaf_regression.py",
       "bytes": 3345,
       "sha256": "b53d6e5067b4a9c63689729872466afba930d54bd9dc294dd37924f54c45bcfa"
+    },
+    {
+      "path": "scripts/slipsort.swift",
+      "bytes": 13493,
+      "sha256": "26ffa949363b714758956f8935c9b5523518e7d7a761c8473bffc48d8b719dbe"
     },
     {
       "path": "scripts/test_cost_model.py",
