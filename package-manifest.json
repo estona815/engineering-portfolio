@@ -43,8 +43,8 @@
     },
     {
       "path": "case-studies/devpost-qa.md",
-      "bytes": 24406,
-      "sha256": "cf77c5be3944037b4c8d480aeff4395f14088e8aa58627c473123d1e5c01a0bb"
+      "bytes": 25131,
+      "sha256": "26619f86fee15d8df35da31455a22033dd8820310551eac749173f9786acffba"
     },
     {
       "path": "case-studies/focus-battery.md",
@@ -234,7 +234,7 @@
     {
       "path": "scripts/demo_assets.json",
       "bytes": 4744,
-      "sha256": "22ec808a530a9e2cb7d0e4b1b2b540144e5272c7e1a8eef9bb590f2ec307fb32"
+      "sha256": "f48d02c39f8e32fd0864dc49de4f9d06fb2ba6b6412b3f50828622e14f3ced81"
     },
     {
       "path": "scripts/demo_checks.py",
