@@ -11,6 +11,21 @@
 
 **[이력서](docs/RESUME_QA_KO.md)** · [프로젝트 안내](docs/PROJECT_INDEX.md) · [수상·선정 근거](docs/ACHIEVEMENTS.md) · [English](README.en.md)
 
+[**Devpost 검증 사례 3건과 비현금 후원사상 2건**](case-studies/devpost-qa.md) · [QueueCast 실행](https://estona815.github.io/queuecast/) · [재현용 소스 ZIP](https://github.com/estona815/queuecast/archive/798769dd625b16e9928f54567e9f994132785b64.zip)
+
+**QueueCast에서 하루를 빼도 결론이 같을까?** 뉴욕시 311 민원 건수에 가상의 210명 근무표를 적용해 하루 최대 한 명의 근무조를 변경했습니다. 자정에 미처리 업무를 이관하면 2025년 4분기 이관량이 13건 줄지만, 10월 22일만 집계에서 빼면 35건 늘어납니다. 매시간 이관하면 어느 하루를 빼도 795~877건 줄었습니다. 실제 기관의 운영 효과는 측정하지 않았습니다.
+
+<details>
+<summary>브라우저 결과를 Python으로 대조하는 방법</summary>
+
+1. 실행 화면의 뉴욕 2025년 4분기 예시에서 210명을 유지하고 **What if only one person can switch shifts?**를 엽니다.
+2. **Handoff for this pilot only**에서 **At midnight**를 고릅니다. 한 명만 옮기는 안의 분기 이관량 차이를 확인합니다.
+3. 위 ZIP을 풀고 `pilot_audit.py`가 있는 폴더에서 `python3 -B pilot_audit.py --json`을 실행합니다. 첫 번째 뉴욕 분기의 `staff = 210`, `hours = 24` 항목에서 `pilot_saved`는 13입니다. `reversals`에는 하루씩 제외했을 때 결론이 뒤집힌 날짜 7개가 나옵니다.
+
+예측에 사용한 과거 기록은 그대로 두고 평가에서만 하루를 제외했습니다. Codex가 구현과 검증 코드 작성을 지원했습니다.
+
+</details>
+
 ## 대표 성과 · 전주시장상
 
 **전주시 「2026 인구혁신 프로젝트」 시민 정책 제안 공모 최우수상(전주시장상)**  
